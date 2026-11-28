@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-11-28T09:49:11.746Z",
+  "updatedAt": "2026-11-28T17:57:06.106Z",
   "jobs": [
-    {
-      "at": "2026-11-09T04:46:43.936Z",
-      "title": "FocusFlow：纯前端2.5ms搞定复杂架构图智能边缘吸附",
-      "url": "https://eleduck.com/posts/XNfOzN",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-09T04:46:45.503Z",
       "title": "Customer.io: Senior Product Manager, Workflows",
@@ -2099,6 +2092,13 @@
       "title": "具身模型算法研究员-世界模型，地点北京",
       "url": "https://www.v2ex.com/t/1260582",
       "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-11-28T17:57:06.106Z",
+      "title": "10 年 Java 后端 / 架构狮，寻找远程兼职或短期项目（Spring Boot / Redis / AI 智能体）",
+      "url": "https://eleduck.com/posts/oQfRra",
+      "source": "电鸭社区",
       "score": null
     }
   ]
