@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-11-28T17:57:06.106Z",
+  "updatedAt": "2026-11-29T05:44:40.372Z",
   "jobs": [
-    {
-      "at": "2026-11-09T04:46:45.503Z",
-      "title": "Customer.io: Senior Product Manager, Workflows",
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-product-manager-workflows",
-      "source": "WWR·产品",
-      "score": 6
-    },
-    {
-      "at": "2026-11-09T04:46:46.995Z",
-      "title": "FIRY: Head of Product - Beamable",
-      "url": "https://weworkremotely.com/remote-jobs/firy-head-of-product-beamable",
-      "source": "WWR·产品",
-      "score": 0
-    },
     {
       "at": "2026-11-09T04:46:48.486Z",
       "title": "Patchstack: Senior Product Manager",
@@ -2098,6 +2084,20 @@
       "at": "2026-11-28T17:57:06.106Z",
       "title": "10 年 Java 后端 / 架构狮，寻找远程兼职或短期项目（Spring Boot / Redis / AI 智能体）",
       "url": "https://eleduck.com/posts/oQfRra",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-11-29T05:44:40.370Z",
+      "title": "这份工作我该不该投？一个程序员找兼职和全职的几段真实经历",
+      "url": "https://eleduck.com/posts/OGf10l",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-11-29T05:44:40.372Z",
+      "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
+      "url": "https://eleduck.com/posts/QZfLYV",
       "source": "电鸭社区",
       "score": null
     }
