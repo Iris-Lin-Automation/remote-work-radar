@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-11-29T05:44:40.372Z",
+  "updatedAt": "2026-11-29T15:06:33.246Z",
   "jobs": [
-    {
-      "at": "2026-11-09T04:46:48.486Z",
-      "title": "Patchstack: Senior Product Manager",
-      "url": "https://weworkremotely.com/remote-jobs/patchstack-senior-product-manager",
-      "source": "WWR·产品",
-      "score": 0
-    },
-    {
-      "at": "2026-11-09T15:16:48.677Z",
-      "title": "[内推]20261109 渣打银行 广州 & 天津 | 61 个在招岗位",
-      "url": "https://www.v2ex.com/t/1255665",
-      "source": "V2EX·招聘",
-      "score": 10
-    },
     {
       "at": "2026-11-09T15:16:50.247Z",
       "title": "[香港招聘] AI Agent 開發工程師 | 港币 25K-35K/月",
@@ -2099,6 +2085,20 @@
       "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
       "url": "https://eleduck.com/posts/QZfLYV",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-11-29T15:06:33.245Z",
+      "title": "AIPower, Inc.招聘全职远程工作全栈工程师",
+      "url": "https://yuancheng.work/7480.html",
+      "source": "远程.work·开发",
+      "score": null
+    },
+    {
+      "at": "2026-11-29T15:06:33.246Z",
+      "title": "Gaays招聘全职远程工作全栈工程师",
+      "url": "https://yuancheng.work/7474.html",
+      "source": "远程.work·开发",
       "score": null
     }
   ]
