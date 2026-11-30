@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-11-29T15:06:33.246Z",
+  "updatedAt": "2026-11-30T06:21:28.288Z",
   "jobs": [
-    {
-      "at": "2026-11-09T15:16:50.247Z",
-      "title": "[香港招聘] AI Agent 開發工程師 | 港币 25K-35K/月",
-      "url": "https://www.v2ex.com/t/1255630",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-09T15:16:51.838Z",
-      "title": "[香港招聘] 推薦算法工程師 | 港币 30K-50K/月",
-      "url": "https://www.v2ex.com/t/1255601",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-09T15:16:53.422Z",
-      "title": "炒股导致负债，准备重组",
-      "url": "https://eleduck.com/posts/z1fBkm",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-09T15:16:55.003Z",
       "title": "远程兼职UI设计师",
@@ -2099,6 +2078,27 @@
       "title": "Gaays招聘全职远程工作全栈工程师",
       "url": "https://yuancheng.work/7474.html",
       "source": "远程.work·开发",
+      "score": null
+    },
+    {
+      "at": "2026-11-30T06:21:28.277Z",
+      "title": "Kimi AI | Design Engineer 全职",
+      "url": "https://www.v2ex.com/t/1260924",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-11-30T06:21:28.287Z",
+      "title": "如何安稳度过二十几岁焦虑迷茫的“Odyssey”时期",
+      "url": "https://eleduck.com/posts/kRfZZk",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-11-30T06:21:28.288Z",
+      "title": "独立开发 8 个月止损复盘：把 1,270 篇 Shopify 站无损迁 Cloudflare（$27→$0）+ 14 个线上容器零停机搬家",
+      "url": "https://eleduck.com/posts/laf55v",
+      "source": "电鸭社区",
       "score": null
     }
   ]
