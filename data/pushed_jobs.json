@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-11-30T06:21:28.288Z",
+  "updatedAt": "2026-11-30T20:50:49.255Z",
   "jobs": [
-    {
-      "at": "2026-11-09T15:16:55.003Z",
-      "title": "远程兼职UI设计师",
-      "url": "https://eleduck.com/posts/qzf1n5",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-09T15:16:56.589Z",
-      "title": "给一家钢管厂搭完知识库，我发现最难的不是模型",
-      "url": "https://eleduck.com/posts/rdf3oV",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-09T15:16:58.172Z",
-      "title": "EtherCAT协议、Profinet工业网络产品设计（项目合作）",
-      "url": "https://eleduck.com/posts/GzfRjx",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-09T15:16:59.777Z",
       "title": "用AI做工资分摊样表：10000.01元分三份，怎样处理尾差？",
@@ -2098,6 +2077,27 @@
       "at": "2026-11-30T06:21:28.288Z",
       "title": "独立开发 8 个月止损复盘：把 1,270 篇 Shopify 站无损迁 Cloudflare（$27→$0）+ 14 个线上容器零停机搬家",
       "url": "https://eleduck.com/posts/laf55v",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-11-30T20:50:49.252Z",
+      "title": "[内推]20261130 渣打银行 广州 & 天津 | 62 个在招岗位",
+      "url": "https://www.v2ex.com/t/1260974",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-11-30T20:50:49.254Z",
+      "title": "[杭州] 之江实验室 科学数据枢纽研究中心 招 大模型 / 搜索 / 数据平台 工程师（校招+社招+博后）",
+      "url": "https://www.v2ex.com/t/1260945",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-11-30T20:50:49.255Z",
+      "title": "【全职+远程办公+缴纳社保】跨境电商 Shopify 店长运营 8-14K+",
+      "url": "https://eleduck.com/posts/OGf11l",
       "source": "电鸭社区",
       "score": null
     }
