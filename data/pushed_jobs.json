@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-04T08:52:49.160Z",
+  "updatedAt": "2026-12-04T18:44:57.328Z",
   "jobs": [
-    {
-      "at": "2026-11-09T23:58:12.975Z",
-      "title": "Social Media Manager",
-      "url": "https://jobicy.com/jobs/160083-social-media-manager-2",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
     {
       "at": "2026-11-09T23:58:14.541Z",
       "title": "Senior Product Manager,Compliance(12 months contract)",
@@ -2099,6 +2092,13 @@
       "title": "AI自动化工作流工程师（兼职／项目制）",
       "url": "https://eleduck.com/posts/gYfYqV",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-04T18:44:57.328Z",
+      "title": "[上海｜北京可远程+短期出差] 招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra",
+      "url": "https://www.v2ex.com/t/1262280",
+      "source": "V2EX·招聘",
       "score": null
     }
   ]
