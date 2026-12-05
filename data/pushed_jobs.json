@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-04T18:44:57.328Z",
+  "updatedAt": "2026-12-05T12:57:01.999Z",
   "jobs": [
-    {
-      "at": "2026-11-09T23:58:14.541Z",
-      "title": "Senior Product Manager,Compliance(12 months contract)",
-      "url": "https://jobicy.com/jobs/160080-senior-product-managercompliance12-months-contract",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
     {
       "at": "2026-11-09T23:58:16.094Z",
       "title": "Payment Product Manager (Fiat)",
@@ -2099,6 +2092,13 @@
       "title": "[上海｜北京可远程+短期出差] 招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra",
       "url": "https://www.v2ex.com/t/1262280",
       "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-05T12:57:01.999Z",
+      "title": "零外包，我靠 AI 从 0 到 1 做了个地产车位小程序+CRM，顺手把视频号、服务号和线下广告全串起来了",
+      "url": "https://eleduck.com/posts/Djfy3E",
+      "source": "电鸭社区",
       "score": null
     }
   ]
