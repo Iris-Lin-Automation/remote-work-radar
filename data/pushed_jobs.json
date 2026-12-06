@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-06T02:58:21.483Z",
+  "updatedAt": "2026-12-06T12:54:25.542Z",
   "jobs": [
-    {
-      "at": "2026-11-09T23:58:17.648Z",
-      "title": "LLM Applied Data Scientist (RAG/ NLP)",
-      "url": "https://jobicy.com/jobs/160069-llm-applied-data-scientist-rag-nlp",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
-    {
-      "at": "2026-11-09T23:58:19.198Z",
-      "title": "Finance Analyst (12 months contract)",
-      "url": "https://jobicy.com/jobs/160057-finance-analyst-12-months-contract",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
     {
       "at": "2026-11-09T23:58:20.749Z",
       "title": "Business Development - Equity Capital Markets",
@@ -2099,6 +2085,20 @@
       "title": "Lago: E-commerce Purchasing Specialist (Demand Planner)",
       "url": "https://weworkremotely.com/remote-jobs/lago-e-commerce-purchasing-specialist-demand-planner?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-06T12:54:25.540Z",
+      "title": "企业级 AI Agent 落地，真正难的不是模型，是这 5 件事",
+      "url": "https://eleduck.com/posts/qzf1aa",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-06T12:54:25.542Z",
+      "title": "LLM 算报价单，差一分钱就得重来",
+      "url": "https://eleduck.com/posts/z1fBJn",
+      "source": "电鸭社区",
       "score": null
     }
   ]
