@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-06T12:54:25.542Z",
+  "updatedAt": "2026-12-06T21:37:59.941Z",
   "jobs": [
-    {
-      "at": "2026-11-09T23:58:20.749Z",
-      "title": "Business Development - Equity Capital Markets",
-      "url": "https://jobicy.com/jobs/160053-business-development-equity-capital-markets",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
-    {
-      "at": "2026-11-09T23:58:22.304Z",
-      "title": "Business Analytics & Strategic Partnerships (Tokenisation) Manager",
-      "url": "https://jobicy.com/jobs/160052-business-analytics-strategic-partnerships-tokenisation-manager",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
-    {
-      "at": "2026-11-09T23:58:23.856Z",
-      "title": "Binance Accelerator Program - VIP User Operations",
-      "url": "https://jobicy.com/jobs/160051-binance-accelerator-program-vip-user-operations",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
     {
       "at": "2026-11-09T23:58:25.417Z",
       "title": "Manager, Customer Support Engineering",
@@ -2098,6 +2077,27 @@
       "at": "2026-12-06T12:54:25.542Z",
       "title": "LLM 算报价单，差一分钱就得重来",
       "url": "https://eleduck.com/posts/z1fBJn",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-06T21:37:59.938Z",
+      "title": "寻找AI共同协作开发海外项目的工程师",
+      "url": "https://eleduck.com/posts/ZXfBZO",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-06T21:37:59.940Z",
+      "title": "从零做了一款长记忆 AI 应用，我是怎么解决大模型失忆、记忆污染和上下文管理问题的",
+      "url": "https://eleduck.com/posts/5Bf1bL",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-06T21:37:59.941Z",
+      "title": "12 年前端，接远程项目：小程序商城 / 交易系统 / 数据看板，可独立闭环交付",
+      "url": "https://eleduck.com/posts/74f8QA",
       "source": "电鸭社区",
       "score": null
     }
