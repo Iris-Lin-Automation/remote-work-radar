@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-05T12:57:01.999Z",
+  "updatedAt": "2026-12-06T02:58:21.483Z",
   "jobs": [
-    {
-      "at": "2026-11-09T23:58:16.094Z",
-      "title": "Payment Product Manager (Fiat)",
-      "url": "https://jobicy.com/jobs/160074-payment-product-manager-fiat",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
     {
       "at": "2026-11-09T23:58:17.648Z",
       "title": "LLM Applied Data Scientist (RAG/ NLP)",
@@ -2099,6 +2092,13 @@
       "title": "零外包，我靠 AI 从 0 到 1 做了个地产车位小程序+CRM，顺手把视频号、服务号和线下广告全串起来了",
       "url": "https://eleduck.com/posts/Djfy3E",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-06T02:58:21.483Z",
+      "title": "Lago: E-commerce Purchasing Specialist (Demand Planner)",
+      "url": "https://weworkremotely.com/remote-jobs/lago-e-commerce-purchasing-specialist-demand-planner?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
       "score": null
     }
   ]
