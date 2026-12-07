@@ -1,55 +1,6 @@
 {
-  "updatedAt": "2026-12-07T03:00:01.797Z",
+  "updatedAt": "2026-12-07T14:42:31.360Z",
   "jobs": [
-    {
-      "at": "2026-11-10T06:50:44.854Z",
-      "title": "海外广告投放优化师（工具类 App）远程办公",
-      "url": "https://www.v2ex.com/t/1255822",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T06:50:46.381Z",
-      "title": "远程技术招聘｜ 36 类岗位，覆盖 Go、 Java 、Flutter、AI、算法与安全",
-      "url": "https://www.v2ex.com/t/1255777",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T06:50:47.890Z",
-      "title": "招聘： 商务经理（机构）",
-      "url": "https://www.v2ex.com/t/1255761",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T06:50:49.492Z",
-      "title": "远程协作｜海外 AI 短剧运营兼职 - AI短剧品牌运营全栈工作",
-      "url": "https://eleduck.com/posts/W9fxZX",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T06:50:51.019Z",
-      "title": "医疗器械企业 寻找3D建模渲染 海报设计师",
-      "url": "https://eleduck.com/posts/Vvfa8v",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T06:50:52.575Z",
-      "title": "【分享·远程外包】Upwork：AI 发票数据提取（Python+GPT）$150",
-      "url": "https://eleduck.com/posts/3EfRmY",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T06:50:54.138Z",
-      "title": "居家工作求职在网上查找就都是骗人的吗？",
-      "url": "https://eleduck.com/posts/1nfOg4",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-10T06:50:55.657Z",
       "title": "社会存在35+问题，现实中，怎么能规避呢？",
@@ -2099,6 +2050,55 @@
       "title": "[内推]20261207 渣打银行 广州 & 天津 | 60 个在招岗位",
       "url": "https://www.v2ex.com/t/1262644",
       "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T14:42:31.354Z",
+      "title": "欧美 Web 全栈工程师 - 杭州",
+      "url": "https://www.v2ex.com/t/1262784",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T14:42:31.356Z",
+      "title": "【付费外包】海外购物平台账号注册及管理自动化项目",
+      "url": "https://eleduck.com/posts/1nfOBq",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T14:42:31.356Z",
+      "title": "【全职远程】12K–18K/产品设计师（产品经理&UX设计）/跨境电商平台",
+      "url": "https://eleduck.com/posts/a4fboW",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T14:42:31.357Z",
+      "title": "用零外部依赖纯前端写了个外贸水晶 3D 激光内雕定制器，顺手接了 n8n 报价结构",
+      "url": "https://eleduck.com/posts/mbfKDG",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T14:42:31.358Z",
+      "title": "30多岁在国内找工作越来越难，去海外会好一点吗？",
+      "url": "https://eleduck.com/posts/82fKjv",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T14:42:31.359Z",
+      "title": "把每天 40 分钟的手工简报压到 10 秒：n8n + 飞书 + 本地模型的真实配置",
+      "url": "https://eleduck.com/posts/2LfWjz",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T14:42:31.360Z",
+      "title": "从 Vibe Coding 到命理引擎：一个命理爱好者的 AI 产品实践",
+      "url": "https://eleduck.com/posts/laf5yj",
+      "source": "电鸭社区",
       "score": null
     }
   ]
