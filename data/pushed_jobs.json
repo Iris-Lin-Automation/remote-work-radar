@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-06T21:37:59.941Z",
+  "updatedAt": "2026-12-07T03:00:01.797Z",
   "jobs": [
-    {
-      "at": "2026-11-09T23:58:25.417Z",
-      "title": "Manager, Customer Support Engineering",
-      "url": "https://jobicy.com/jobs/160038-manager-customer-support-engineering-2",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T06:50:43.310Z",
-      "title": "[上海] YC W24 出海 AI SaaS 招产品工程师",
-      "url": "https://www.v2ex.com/t/1255850",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
     {
       "at": "2026-11-10T06:50:44.854Z",
       "title": "海外广告投放优化师（工具类 App）远程办公",
@@ -2099,6 +2085,20 @@
       "title": "12 年前端，接远程项目：小程序商城 / 交易系统 / 数据看板，可独立闭环交付",
       "url": "https://eleduck.com/posts/74f8QA",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T03:00:01.796Z",
+      "title": "技术与 AI 岗位招聘｜研发、算法、运维安全、数据及 AI 视频方向",
+      "url": "https://www.v2ex.com/t/1262681",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-07T03:00:01.797Z",
+      "title": "[内推]20261207 渣打银行 广州 & 天津 | 60 个在招岗位",
+      "url": "https://www.v2ex.com/t/1262644",
+      "source": "V2EX·招聘",
       "score": null
     }
   ]
