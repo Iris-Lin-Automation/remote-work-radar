@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-09T03:16:31.388Z",
+  "updatedAt": "2026-12-09T17:39:18.495Z",
   "jobs": [
-    {
-      "at": "2026-11-10T16:07:14.550Z",
-      "title": "全球远程ai公司-前后端全栈&ai engineer&研发lead&ios&安卓&pm",
-      "url": "https://eleduck.com/posts/BaflLv",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:16.046Z",
-      "title": "远程兼职】AI 全栈工程师（技术负责）",
-      "url": "https://eleduck.com/posts/EQfz4W",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:17.547Z",
-      "title": "给我们原生AI agent项目“妙音Sarasvati”找运营合伙人",
-      "url": "https://eleduck.com/posts/L5f0oa",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-10T16:07:19.047Z",
       "title": "发现电鸭慢慢沦为了廉价用工平台",
@@ -2099,6 +2078,27 @@
       "title": "国外b2b平台开发",
       "url": "https://eleduck.com/posts/5Bf1yJ",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-09T17:39:18.478Z",
+      "title": "远程（年前技术岗位不多了） 资深大数据开发工程师/AI 研发工程师/高级 GO 开发工程师/Go 全栈后端工程师/Go 后端开发工程师/AI 全栈开发工程师/后端工程师（高级/资深 Golang 开发工程师-视频播放方向）/高级后端架构师",
+      "url": "https://www.v2ex.com/t/1263459",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-09T17:39:18.485Z",
+      "title": "远程高级 GO 开发工程师",
+      "url": "https://www.v2ex.com/t/1263373",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-09T17:39:18.495Z",
+      "title": "QuantScript招聘兼职远程工作创始人助理",
+      "url": "https://yuancheng.work/7701.html",
+      "source": "远程.work·其他",
       "score": null
     }
   ]
