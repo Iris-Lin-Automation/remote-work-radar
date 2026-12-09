@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-08T17:42:50.669Z",
+  "updatedAt": "2026-12-09T03:16:31.388Z",
   "jobs": [
-    {
-      "at": "2026-11-10T16:07:10.410Z",
-      "title": "居家兼职｜每天1-2h 时薪30 月结",
-      "url": "https://eleduck.com/posts/2LfWLQ",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:13.054Z",
-      "title": "项目复盘-两轮电动车管理系统",
-      "url": "https://eleduck.com/posts/kRfZ1d",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-10T16:07:14.550Z",
       "title": "全球远程ai公司-前后端全栈&ai engineer&研发lead&ios&安卓&pm",
@@ -2099,6 +2085,20 @@
       "title": "a842519519招聘全职/兼职远程工作SEO 优化师",
       "url": "https://yuancheng.work/7624.html",
       "source": "远程.work·市场",
+      "score": null
+    },
+    {
+      "at": "2026-12-09T03:16:31.386Z",
+      "title": "[招聘｜base 上海] Agent 全栈工程师 & AI 产品经理",
+      "url": "https://www.v2ex.com/t/1263226",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-09T03:16:31.388Z",
+      "title": "国外b2b平台开发",
+      "url": "https://eleduck.com/posts/5Bf1yJ",
+      "source": "电鸭社区",
       "score": null
     }
   ]
