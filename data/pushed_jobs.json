@@ -1,174 +1,6 @@
 {
-  "updatedAt": "2026-12-09T17:39:18.495Z",
+  "updatedAt": "2026-12-10T07:22:06.551Z",
   "jobs": [
-    {
-      "at": "2026-11-10T16:07:19.047Z",
-      "title": "发现电鸭慢慢沦为了廉价用工平台",
-      "url": "https://eleduck.com/posts/njfDqa",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:20.540Z",
-      "title": "AI短剧剧本审核专员（剧审）等相关岗位",
-      "url": "https://eleduck.com/posts/yGf509",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:22.032Z",
-      "title": "AI Content Specialist",
-      "url": "https://jobicy.com/jobs/161081-ai-content-specialist",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:23.533Z",
-      "title": "Channel Account Manager, Japan",
-      "url": "https://jobicy.com/jobs/161080-channel-account-manager-japan",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:25.020Z",
-      "title": "Partner Compliance & Onboarding Coordinator",
-      "url": "https://jobicy.com/jobs/161079-partner-compliance-onboarding-coordinator",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:26.547Z",
-      "title": "Sales Success Specialist (B2B)",
-      "url": "https://jobicy.com/jobs/161078-sales-success-specialist-b2b-2",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:28.098Z",
-      "title": "Account Executive",
-      "url": "https://jobicy.com/jobs/161077-account-executive-34",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
-    {
-      "at": "2026-11-10T16:07:29.596Z",
-      "title": "Senior Account Executive(APAC)",
-      "url": "https://jobicy.com/jobs/161076-senior-account-executiveapac",
-      "source": "Jobicy·APAC",
-      "score": 20
-    },
-    {
-      "at": "2026-11-10T16:07:31.093Z",
-      "title": "Technical Support Engineer",
-      "url": "https://jobicy.com/jobs/161075-technical-support-engineer-8",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-10T16:07:32.590Z",
-      "title": "Field Marketing Manager, Japan",
-      "url": "https://jobicy.com/jobs/161074-field-marketing-manager-japan",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-10T16:07:34.084Z",
-      "title": "Principal Security Operations Center Analyst",
-      "url": "https://jobicy.com/jobs/161073-principal-security-operations-center-analyst",
-      "source": "Jobicy·APAC",
-      "score": 20
-    },
-    {
-      "at": "2026-11-10T16:07:35.586Z",
-      "title": "Customer Success Specialist I (Spanish Bilingual)",
-      "url": "https://jobicy.com/jobs/161072-customer-success-specialist-i-spanish-bilingual",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:37.085Z",
-      "title": "Content & Communications Intern",
-      "url": "https://jobicy.com/jobs/161030-content-communications-intern",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:38.599Z",
-      "title": "Channel Account Manager II",
-      "url": "https://jobicy.com/jobs/161029-channel-account-manager-ii",
-      "source": "Jobicy·APAC",
-      "score": 20
-    },
-    {
-      "at": "2026-11-10T16:07:40.086Z",
-      "title": "Customer Support Team Lead",
-      "url": "https://jobicy.com/jobs/161028-customer-support-team-lead",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:41.611Z",
-      "title": "Business Development Executive (South Australia and Tasmania, Dairy)",
-      "url": "https://jobicy.com/jobs/161027-business-development-executive-south-australia-and-tasmania-dairy",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:44.718Z",
-      "title": "Graphic Artist",
-      "url": "https://jobicy.com/jobs/161026-graphic-artist",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:46.260Z",
-      "title": "Channel Account Manager I",
-      "url": "https://jobicy.com/jobs/161024-channel-account-manager-i",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-10T16:07:47.792Z",
-      "title": "Client Support Specialist (Workplaces - B2B)",
-      "url": "https://jobicy.com/jobs/161023-client-support-specialist-workplaces-b2b",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-10T16:07:49.418Z",
-      "title": "Site Reliability Engineer",
-      "url": "https://jobicy.com/jobs/161022-site-reliability-engineer-6",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:50.946Z",
-      "title": "Regional Sales Manager (Upper South Island, NZ)",
-      "url": "https://jobicy.com/jobs/161021-regional-sales-manager-upper-south-island-nz",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T16:07:52.434Z",
-      "title": "Account Executive (AU, NZ)",
-      "url": "https://jobicy.com/jobs/161020-account-executive-au-nz",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-10T22:52:20.566Z",
-      "title": "remote DSP／ AdX 交付运营//DSP 运营（国内&海外）// 社群与粉丝运营//海外社媒运营//活动策划与增长// H5 游戏开发工程师（海外社区方向）//海外社区运营（游戏社区方向）//AI 研发工程师",
-      "url": "https://www.v2ex.com/t/1255996",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T22:52:22.083Z",
-      "title": "Channel Sales Engineer, Singapore",
-      "url": "https://jobicy.com/jobs/161158-channel-sales-engineer-singapore",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
     {
       "at": "2026-11-10T22:52:23.597Z",
       "title": "Channel Account Manager, Singapore",
@@ -2099,6 +1931,174 @@
       "title": "QuantScript招聘兼职远程工作创始人助理",
       "url": "https://yuancheng.work/7701.html",
       "source": "远程.work·其他",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.532Z",
+      "title": "Singapore Shipping Manager",
+      "url": "https://jobicy.com/jobs/160708-singapore-shipping-manager",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.533Z",
+      "title": "Director, Regional Sales",
+      "url": "https://jobicy.com/jobs/160706-director-regional-sales",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.535Z",
+      "title": "LLM Applied Data Scientist (RAG/ NLP)",
+      "url": "https://jobicy.com/jobs/160069-llm-applied-data-scientist-rag-nlp",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.535Z",
+      "title": "Product Lead Counsel",
+      "url": "https://jobicy.com/jobs/159918-product-lead-counsel",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.537Z",
+      "title": "Regional Sales Manager (Southern NSW)",
+      "url": "https://jobicy.com/jobs/154941-regional-sales-manager-southern-nsw",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.537Z",
+      "title": "Customer Success - Australia Clients",
+      "url": "https://jobicy.com/jobs/151135-customer-success-australia-clients",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.538Z",
+      "title": "Senior Customer Technical Program Manager - Data Center",
+      "url": "https://jobicy.com/jobs/150288-senior-customer-technical-program-manager-data-center",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.539Z",
+      "title": "ClickHouse: Director, APJ Field Operations",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-director-apj-field-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.540Z",
+      "title": "Tilt: Senior Backend Engineer, Blipay",
+      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-backend-engineer-blipay?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.540Z",
+      "title": "Mercury: Staff Strategic Operations Program Manager - GTM",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-staff-strategic-operations-program-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.541Z",
+      "title": "Mercury: Software Engineer - Product",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.542Z",
+      "title": "Stripe: People Project Manager - Change Management and Enablement",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-people-project-manager-change-management-and-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.543Z",
+      "title": "Tailscale: Security Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.543Z",
+      "title": "Tailscale: Security Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.544Z",
+      "title": "Affirm: Manager, Software Engineering (Marketing and Privacy Engineering)",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketing-and-privacy-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WWR·后端",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.545Z",
+      "title": "Veriforce: Senior Data Scientist",
+      "url": "https://weworkremotely.com/remote-jobs/veriforce-senior-data-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.546Z",
+      "title": "Affirm: Manager, Software Engineering (Marketplace Performance)",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketplace-performance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.547Z",
+      "title": "Keeper Security: Senior Sales Engineer, Identity Security",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-identity-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.547Z",
+      "title": "Grafana Labs: AI Staff Application Security Engineer | Ireland | Remote",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.548Z",
+      "title": "Grafana Labs: AI Staff Application Security Engineer | Germany | Remote",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.549Z",
+      "title": "Pinterest: Staff Security Software Engineer, Detection & Response",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.550Z",
+      "title": "Dropbox: Senior Product Manager, Web Experience",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WWR·产品",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.551Z",
+      "title": "Dropbox: Senior Product Manager, Web Experience",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WWR·产品",
+      "score": null
+    },
+    {
+      "at": "2026-12-10T07:22:06.551Z",
+      "title": "Remote跨境电商独立站运营/销售合伙人（长期稳定发展 可居家 可线下）EC-technology",
+      "url": "https://eleduck.com/posts/74f8nd",
+      "source": "电鸭社区",
       "score": null
     }
   ]
