@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-11T17:40:45.696Z",
+  "updatedAt": "2026-12-12T09:11:05.124Z",
   "jobs": [
-    {
-      "at": "2026-11-10T22:52:26.626Z",
-      "title": "Business Development Executive (Waikato)",
-      "url": "https://jobicy.com/jobs/161155-business-development-executive-waikato",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T22:52:28.151Z",
-      "title": "Forward Deployed Engineer - Singapore",
-      "url": "https://jobicy.com/jobs/161153-forward-deployed-engineer-singapore",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
-    {
-      "at": "2026-11-10T22:52:29.670Z",
-      "title": "Regional Sales Manager, New Zealand (Enterprise)",
-      "url": "https://jobicy.com/jobs/161152-regional-sales-manager-new-zealand-enterprise",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T22:52:31.182Z",
-      "title": "Sales Success Specialist (B2C)",
-      "url": "https://jobicy.com/jobs/161151-sales-success-specialist-b2c",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-10T22:52:32.703Z",
-      "title": "Mid-Market Account Executive, Japan",
-      "url": "https://jobicy.com/jobs/161150-mid-market-account-executive-japan",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
     {
       "at": "2026-11-10T22:52:34.216Z",
       "title": "Senior Reliability Engineer",
@@ -2099,6 +2064,41 @@
       "title": "滴滴国际化现金贷团队组内急招直推，求研发简历",
       "url": "https://www.v2ex.com/t/1263910",
       "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-12T09:11:05.119Z",
+      "title": "招个前端 remote 有流式对话经验的",
+      "url": "https://www.v2ex.com/t/1264113",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-12T09:11:05.121Z",
+      "title": "💻 技术岗位专场 ｜ 33 个在招，全远程办公",
+      "url": "https://www.v2ex.com/t/1264048",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-12T09:11:05.122Z",
+      "title": "【远程/接受小白】电商销售伙伴｜0经验带教｜带你入局出海赛道",
+      "url": "https://eleduck.com/posts/kRfZ7x",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-12T09:11:05.123Z",
+      "title": "在深圳做大模型算法，想创业",
+      "url": "https://eleduck.com/posts/njfDl8",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-12T09:11:05.124Z",
+      "title": "AI / data engineer - 初创团队MCP数据产品 - 远程或混合办公（可签订香港合同）",
+      "url": "https://eleduck.com/posts/XNfOvp",
+      "source": "电鸭社区",
       "score": null
     }
   ]
