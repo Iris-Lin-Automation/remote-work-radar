@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-16T01:56:18.206Z",
+  "updatedAt": "2026-12-16T13:13:12.829Z",
   "jobs": [
-    {
-      "at": "2026-11-11T21:04:06.677Z",
-      "title": "Workforce Management - Real Time Analyst",
-      "url": "https://jobicy.com/jobs/161291-workforce-management-real-time-analyst",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T02:42:03.536Z",
-      "title": "广州招两个 go， 3 年。15k 起",
-      "url": "https://www.v2ex.com/t/1256374",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T02:42:05.018Z",
-      "title": "北京 MaaS 急招/组内直推 - 运维(k8s) /后端开发（go) ^^",
-      "url": "https://www.v2ex.com/t/1256268",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
     {
       "at": "2026-11-12T02:42:06.505Z",
       "title": "Kaon AI 招人｜ AI Platform 工程师",
@@ -2098,6 +2077,27 @@
       "at": "2026-12-16T01:56:18.206Z",
       "title": "做了20多年游戏研发，最近我用Go写了一个AI Agent框架，让一群AI坐在一起玩狼人杀",
       "url": "https://eleduck.com/posts/W9fxg7",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T13:13:12.827Z",
+      "title": "[北京五道口] AI 公司求运维 SRE",
+      "url": "https://www.v2ex.com/t/1265254",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T13:13:12.828Z",
+      "title": "跨境电商业务拓展，诚聘引流/开店专员",
+      "url": "https://eleduck.com/posts/ZXfB3k",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T13:13:12.829Z",
+      "title": "两笔 59 元的回款，该算一次还是两次？",
+      "url": "https://eleduck.com/posts/82fKYn",
       "source": "电鸭社区",
       "score": null
     }
