@@ -1,216 +1,6 @@
 {
-  "updatedAt": "2026-12-15T04:31:39.511Z",
+  "updatedAt": "2026-12-16T01:56:18.206Z",
   "jobs": [
-    {
-      "at": "2026-11-11T04:49:34.773Z",
-      "title": "深圳｜兼职全栈开发工程师｜微信小程序＋物业 SaaS 长期维护",
-      "url": "https://eleduck.com/posts/rdf37V",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T04:49:36.293Z",
-      "title": "免费住 + 600P 算力 + 本地文旅订单，我们在找 10 位共创者",
-      "url": "https://eleduck.com/posts/jAfW42",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T04:49:37.803Z",
-      "title": "AI 视频创作与剪辑师（远程）",
-      "url": "https://eleduck.com/posts/JpfVBO",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:36:57.025Z",
-      "title": "招聘： 高级区块链开发工程师（跨链方向）， 高级服务端开发工程师， 链上数据开发工程师， EVM 交易路由工程师。",
-      "url": "https://www.v2ex.com/t/1256271",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:36:58.520Z",
-      "title": "AI 内容生成专员（视频剪辑） 纸飞机 : @aaaaaawe123",
-      "url": "https://www.v2ex.com/t/1256264",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:00.040Z",
-      "title": "[全远程｜硅谷背景美资小团队] 资深全栈工程师｜ AI 广告创意 SaaS 产品｜亚太时区",
-      "url": "https://www.v2ex.com/t/1256247",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:01.554Z",
-      "title": "武汉扁平化科技公司招聘前端/后端/全栈开发，双休/五险一金/15 天春节假期/团建福利/育儿假等等",
-      "url": "https://www.v2ex.com/t/1256240",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:03.068Z",
-      "title": "公司要求报名腾讯云培训认证，公司报销，有没有知道的哪些比较有含金量",
-      "url": "https://www.v2ex.com/t/1256193",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:04.571Z",
-      "title": "[广州] Java 全栈开发工程师 15~30K",
-      "url": "https://www.v2ex.com/t/1256159",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:06.094Z",
-      "title": "[内推][蚂蚁]Agent 工程全栈/前端 内推啦欢迎投递简历",
-      "url": "https://www.v2ex.com/t/1256155",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:07.614Z",
-      "title": "AI 私有化部署踩坑：K8s csi-driver-nfs 存储排障实录",
-      "url": "https://eleduck.com/posts/2LfWVQ",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:09.119Z",
-      "title": "7000-10000rmb｜Remote | 广告客户执行 | 海外达人营销（3个月短期岗）",
-      "url": "https://eleduck.com/posts/njfDZa",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:10.626Z",
-      "title": "新媒体运营（小红书/知乎/抖音/快手）",
-      "url": "https://eleduck.com/posts/XNfOyg",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:12.124Z",
-      "title": "💡跨境支付头部公司热招产研岗位",
-      "url": "https://eleduck.com/posts/N0fnAJ",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:13.633Z",
-      "title": "技术工作者以个人身份揽项目好还是以公司的名义揽项目好?",
-      "url": "https://eleduck.com/posts/yGf5n9",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:15.150Z",
-      "title": "【项目合作｜北上深港】珞瑜云科招募 FDE / AI 应用工程师",
-      "url": "https://eleduck.com/posts/3EfRNY",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T13:37:16.657Z",
-      "title": "开界科技招聘全职远程工作AI短剧制作【编剧】",
-      "url": "https://yuancheng.work/7178.html",
-      "source": "远程.work·运营",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T21:03:47.228Z",
-      "title": "有项目想做？寻找 AI 开发与创业合作伙伴？",
-      "url": "https://www.v2ex.com/t/1256315",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T21:03:48.706Z",
-      "title": "[求职] 24 届非科班 / 全栈实战派 / 寻找上海 AI 产品与落地岗",
-      "url": "https://www.v2ex.com/t/1256310",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T21:03:50.222Z",
-      "title": "找份休息日远程兼职测试、测试开发",
-      "url": "https://eleduck.com/posts/JpfVgO",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T21:03:51.754Z",
-      "title": "Associate Program Manager, Technical Outreach",
-      "url": "https://jobicy.com/jobs/161326-associate-program-manager-technical-outreach",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-11T21:03:53.238Z",
-      "title": "Engineering Manager/Network Team Lead",
-      "url": "https://jobicy.com/jobs/161303-engineering-manager-network-team-lead-2",
-      "source": "Jobicy·APAC",
-      "score": 20
-    },
-    {
-      "at": "2026-11-11T21:03:54.721Z",
-      "title": "Field Marketing Manager, Australia",
-      "url": "https://jobicy.com/jobs/161302-field-marketing-manager-australia",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-11T21:03:56.197Z",
-      "title": "Business Development Manager - Philippines (Southeast Asia)",
-      "url": "https://jobicy.com/jobs/161301-business-development-manager-philippines-southeast-asia",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T21:03:57.674Z",
-      "title": "VIP & Institutional Sales",
-      "url": "https://jobicy.com/jobs/161300-vip-institutional-sales",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T21:03:59.152Z",
-      "title": "Manager, Security Operations Center",
-      "url": "https://jobicy.com/jobs/161297-manager-security-operations-center-2",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-11T21:04:00.741Z",
-      "title": "Accounting Analyst (Permanent work from home)",
-      "url": "https://jobicy.com/jobs/161296-accounting-analyst-permanent-work-from-home",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-11T21:04:02.227Z",
-      "title": "Project Manager - Global Project Management, Lab Services",
-      "url": "https://jobicy.com/jobs/161295-project-manager-global-project-management-lab-services",
-      "source": "Jobicy·APAC",
-      "score": 10
-    },
-    {
-      "at": "2026-11-11T21:04:03.708Z",
-      "title": "Sales Development - Japan",
-      "url": "https://jobicy.com/jobs/161294-sales-development-japan",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
-    {
-      "at": "2026-11-11T21:04:05.185Z",
-      "title": "Copywriter (Performance) - 12 month contract",
-      "url": "https://jobicy.com/jobs/161292-copywriter-performance-12-month-contract",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
     {
       "at": "2026-11-11T21:04:06.677Z",
       "title": "Workforce Management - Real Time Analyst",
@@ -2098,6 +1888,216 @@
       "at": "2026-12-15T04:31:39.511Z",
       "title": "请教大家：私有化跑 Dify / n8n 升级和防静默停摆都怎么避坑？顺手写了个 10 项只读预检脚本求拍砖",
       "url": "https://eleduck.com/posts/0XfxJQ",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.079Z",
+      "title": "Quality Analyst -",
+      "url": "https://jobicy.com/jobs/169221-quality-analyst",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.080Z",
+      "title": "Medical Information Specialist - Team Lead (Licensed) -",
+      "url": "https://jobicy.com/jobs/169210-medical-information-specialist-team-lead-licensed",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.081Z",
+      "title": "Accounting Specialist - Philippines",
+      "url": "https://jobicy.com/jobs/169208-accounting-specialist-philippines",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.082Z",
+      "title": "SecOps Engineer (New Zealand/Australia/Japan)",
+      "url": "https://jobicy.com/jobs/169120-secops-engineer-new-zealand-australia-japan",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.084Z",
+      "title": "Sales Assist Representative",
+      "url": "https://jobicy.com/jobs/153087-sales-assist-representative",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.085Z",
+      "title": "The Copper River Family of Companies: RICE Object Developer/Oracle Database Administrator (System Programmer)",
+      "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.086Z",
+      "title": "SGS: Global Digital Learning Experience Designer",
+      "url": "https://weworkremotely.com/remote-jobs/sgs-global-digital-learning-experience-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.087Z",
+      "title": "Adobe: Renewal Sales Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/adobe-renewal-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.088Z",
+      "title": "Thomson Reuters: AI Implementation Manager",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.089Z",
+      "title": "CDW: Sales Analytics Lead",
+      "url": "https://weworkremotely.com/remote-jobs/cdw-sales-analytics-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.090Z",
+      "title": "Fiserv: Head of Ignite Payments",
+      "url": "https://weworkremotely.com/remote-jobs/fiserv-head-of-ignite-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.091Z",
+      "title": "NVIDIA: Senior System Software Engineer - Scientific Computing PaaS",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer-scientific-computing-paas?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.092Z",
+      "title": "NVIDIA: Senior Software Architect - Data Center Systems",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-architect-data-center-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.188Z",
+      "title": "VetsEZ: DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)",
+      "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.189Z",
+      "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213",
+      "source": "Greenhouse·Cloudflare",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.190Z",
+      "title": "AI Automation Engineer",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829033002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.191Z",
+      "title": "AI Engineer - FDE (Forward Deployed Engineer)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8574655002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.192Z",
+      "title": "AI Forward Deployed Engineer",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.193Z",
+      "title": "AI Forward Deployed Engineer - France",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.195Z",
+      "title": " AI Forward Deployed Engineer - Germany",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.196Z",
+      "title": "AI Forward Deployed Engineer - Netherlands",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.197Z",
+      "title": "AI Forward Deployed Engineer - Sweden",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.198Z",
+      "title": "Applied AI Architect",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002",
+      "source": "Greenhouse·Databricks",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.199Z",
+      "title": "Solutions Engineer",
+      "url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8",
+      "source": "Ashby·Linear",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.200Z",
+      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b",
+      "source": "Ashby·ElevenLabs",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.201Z",
+      "title": "[杭州余杭] 招聘 1 个 全栈开发工程师 经验要求 5 年左右",
+      "url": "https://www.v2ex.com/t/1264922",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.202Z",
+      "title": "[内推]坐标北京，有一个前端的 HC",
+      "url": "https://www.v2ex.com/t/1264853",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.203Z",
+      "title": "[内推]阿里云智能-解决方案架构师（AI Infra 方向）-华东大区（杭州/南京/上海）40-70k",
+      "url": "https://www.v2ex.com/t/1264811",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.205Z",
+      "title": "最近把十几个 AI Agent 跑进真实业务后，总结了 4 个最容易翻车的工程坑",
+      "url": "https://eleduck.com/posts/4lfRyK",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T01:56:18.206Z",
+      "title": "做了20多年游戏研发，最近我用Go写了一个AI Agent框架，让一群AI坐在一起玩狼人杀",
+      "url": "https://eleduck.com/posts/W9fxg7",
       "source": "电鸭社区",
       "score": null
     }
