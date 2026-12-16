@@ -1,62 +1,6 @@
 {
-  "updatedAt": "2026-12-16T13:13:12.829Z",
+  "updatedAt": "2026-12-16T22:03:19.889Z",
   "jobs": [
-    {
-      "at": "2026-11-12T02:42:06.505Z",
-      "title": "Kaon AI 招人｜ AI Platform 工程师",
-      "url": "https://www.v2ex.com/t/1256243",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T02:42:08.030Z",
-      "title": "D3招聘全职远程工作数字营销专员",
-      "url": "https://yuancheng.work/7189.html",
-      "source": "远程.work·市场",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T02:42:09.539Z",
-      "title": "SKELAR招聘全职/兼职远程工作产品经理",
-      "url": "https://yuancheng.work/7190.html",
-      "source": "远程.work·产品",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:04.175Z",
-      "title": "[内推] 长沙 - 电商 Java 后端",
-      "url": "https://www.v2ex.com/t/1256572",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:05.736Z",
-      "title": "提供就业协助，并将求职申请推荐给合适的公司",
-      "url": "https://www.v2ex.com/t/1256563",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:07.258Z",
-      "title": "济南初级程序员几个月没招不到人，不是说行情不好，都不好找工作吗？",
-      "url": "https://www.v2ex.com/t/1256509",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:08.849Z",
-      "title": "高薪招聘远程全职游戏策划",
-      "url": "https://eleduck.com/posts/0XfxzZ",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:10.406Z",
-      "title": "AI时代，领导认为你啥都能做",
-      "url": "https://eleduck.com/posts/wwfL4m",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-12T12:13:11.995Z",
       "title": "公司快不行了，这环境，工作难找，创业99.999%失败率，怎么敢",
@@ -2098,6 +2042,62 @@
       "at": "2026-12-16T13:13:12.829Z",
       "title": "两笔 59 元的回款，该算一次还是两次？",
       "url": "https://eleduck.com/posts/82fKYn",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.884Z",
+      "title": "Public Sector Partnerships - Australia",
+      "url": "https://jobicy.com/jobs/169464-public-sector-partnerships-australia-3",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.885Z",
+      "title": "Ontologist [gn] | Actian Ontology Lab APAG",
+      "url": "https://jobicy.com/jobs/169448-ontologist-gn-actian-ontology-lab-apag",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.886Z",
+      "title": "M3USA: Software Engineer (Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.887Z",
+      "title": "Collaboration.Ai : Senior Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WWR·后端",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.887Z",
+      "title": "TRM Labs: GTM AI Systems, Revenue Ops",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.888Z",
+      "title": "社区求职求助帖",
+      "url": "https://eleduck.com/posts/82fKln",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.889Z",
+      "title": "独立开发复盘：我做了套AI办公协同系统（Java+Python大模型+多端），开放远程项目合作",
+      "url": "https://eleduck.com/posts/Baflb0",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-16T22:03:19.889Z",
+      "title": "调研了日均两三百款报价的外贸定制厂后，我总结出工厂 AI 智能报价落地的 3 条红线",
+      "url": "https://eleduck.com/posts/EQfzlR",
       "source": "电鸭社区",
       "score": null
     }
