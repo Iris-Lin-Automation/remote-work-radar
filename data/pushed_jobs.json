@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-17T12:25:25.987Z",
+  "updatedAt": "2026-12-17T18:50:16.267Z",
   "jobs": [
-    {
-      "at": "2026-11-12T21:18:54.209Z",
-      "title": "杭州 AI 短剧初创招人 算法-agent-全栈",
-      "url": "https://www.v2ex.com/t/1256642",
-      "source": "V2EX·招聘",
-      "score": 0
-    },
     {
       "at": "2026-11-12T21:18:55.700Z",
       "title": "诚招咸鱼运营远程兼职",
@@ -2099,6 +2092,13 @@
       "title": "Redwood Logistics: Vice President – Supply Chain Engineering",
       "url": "https://weworkremotely.com/remote-jobs/redwood-logistics-vice-president-supply-chain-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T18:50:16.267Z",
+      "title": "开源分享：RAG 知识库客服 Agent，引用可溯源 + 人工兜底（MIT）",
+      "url": "https://eleduck.com/posts/Vvfk7d",
+      "source": "电鸭社区",
       "score": null
     }
   ]
