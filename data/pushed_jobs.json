@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-17T18:50:16.267Z",
+  "updatedAt": "2026-12-17T23:21:11.754Z",
   "jobs": [
-    {
-      "at": "2026-11-12T21:18:55.700Z",
-      "title": "诚招咸鱼运营远程兼职",
-      "url": "https://eleduck.com/posts/OGf1mb",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T21:18:57.180Z",
-      "title": "从业十几年何去何从",
-      "url": "https://eleduck.com/posts/dDfp24",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T21:18:58.658Z",
-      "title": "大家好，20年java开发经验的工程师，求份工作",
-      "url": "https://eleduck.com/posts/z1fBlg",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-12T21:19:00.201Z",
       "title": "[志愿搬运/远程兼职] 招聘线上兼职！国家旅游文创中心在线摇人",
@@ -2099,6 +2078,27 @@
       "title": "开源分享：RAG 知识库客服 Agent，引用可溯源 + 人工兜底（MIT）",
       "url": "https://eleduck.com/posts/Vvfk7d",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T23:21:11.753Z",
+      "title": "Hopper: Staff Machine Learning Engineer, Pricing and Customization",
+      "url": "https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T23:21:11.754Z",
+      "title": "Applied AI Architect, Enterprise",
+      "url": "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+      "source": "Ashby·Notion",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T23:21:11.754Z",
+      "title": "Sovereign AI Lead, Europe & UK",
+      "url": "https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264",
+      "source": "Ashby·Perplexity",
       "score": null
     }
   ]

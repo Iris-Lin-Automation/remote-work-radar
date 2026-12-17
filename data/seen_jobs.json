@@ -1,12 +1,6 @@
 {
-  "updatedAt": "2026-12-17T18:50:16.812Z",
+  "updatedAt": "2026-12-17T23:21:11.942Z",
   "keys": [
-    "wwr_product|https://weworkremotely.com/remote-jobs/snowflake-principal-practice-manager-federal",
-    "wwr_product|https://weworkremotely.com/remote-jobs/oscilar-sr-data-analyst-fraud-aml",
-    "wwr_product|https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering",
-    "wwr_product|https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer-capital-marketplace",
-    "opentrain|https://www.opentrain.ai/jobs/management-consultant-for-ai-business-case-evaluation--cmwzf7q4z004608l4hp64xld1/",
-    "opentrain|https://www.opentrain.ai/jobs/independent-ai-trainer--cmwz9z5ru000008l6phb68uyl/",
     "gh|https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
     "v2ex_jobs|https://www.v2ex.com/t/1260582",
     "eleduck|https://eleduck.com/posts/njfDW3",
@@ -2000,7 +1994,13 @@
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/nvidia-senior-applied-research-scientist-ai-native-numerical-methods?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/nvidia-senior-packaging-technical-engineer-hardware?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "wwr_devops|https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "opentrain|https://www.opentrain.ai/jobs/bengali-english-ai-trainer-model-training-specialist--cmxrdymn4000007jhy80z1hch/"
+    "opentrain|https://www.opentrain.ai/jobs/bengali-english-ai-trainer-model-training-specialist--cmxrdymn4000007jhy80z1hch/",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "opentrain|https://www.opentrain.ai/jobs/aircraft-and-naval-platform-ai-training-sme--cmxrtb7rg001q02owrm0b35sj/",
+    "opentrain|https://www.opentrain.ai/jobs/uas-and-robotics-ai-training-sme--cmxrtb7ge001g02owwudrqa1y/",
+    "ashby|https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+    "ashby|https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264",
+    "ashby|https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a"
   ],
   "lastDigestDate": "2026-12-18"
 }
