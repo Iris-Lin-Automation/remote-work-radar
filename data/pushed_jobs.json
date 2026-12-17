@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-16T22:03:19.889Z",
+  "updatedAt": "2026-12-17T04:44:28.559Z",
   "jobs": [
-    {
-      "at": "2026-11-12T12:13:11.995Z",
-      "title": "公司快不行了，这环境，工作难找，创业99.999%失败率，怎么敢",
-      "url": "https://eleduck.com/posts/5Bf1ka",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:13.530Z",
-      "title": "做了近四年 IoT 设备云，聊聊指令下发和状态对账的坑",
-      "url": "https://eleduck.com/posts/pqfAb7",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:15.075Z",
-      "title": "南京本地找兼职大学生",
-      "url": "https://eleduck.com/posts/z1fBlm",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-12T12:13:16.675Z",
       "title": "#Flutter# #独立开发# #远程工作# #程序员兼职#",
@@ -2098,6 +2077,27 @@
       "at": "2026-12-16T22:03:19.889Z",
       "title": "调研了日均两三百款报价的外贸定制厂后，我总结出工厂 AI 智能报价落地的 3 条红线",
       "url": "https://eleduck.com/posts/EQfzlR",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T04:44:28.558Z",
+      "title": "AI Agent Evaluator",
+      "url": "https://www.opentrain.ai/jobs/korean-ai-agent-evaluator--cmxqkwdi7003x07l0kfj0qj6x/",
+      "source": "OpenTrain",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T04:44:28.559Z",
+      "title": "远程 AI 效能工程师",
+      "url": "https://www.v2ex.com/t/1265418",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T04:44:28.559Z",
+      "title": "做AI Agent时，如何处理大模型响应期间的业务状态变化？",
+      "url": "https://eleduck.com/posts/dDfp58",
       "source": "电鸭社区",
       "score": null
     }
