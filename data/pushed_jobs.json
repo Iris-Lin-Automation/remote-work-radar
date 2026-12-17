@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-17T04:44:28.559Z",
+  "updatedAt": "2026-12-17T12:25:25.987Z",
   "jobs": [
-    {
-      "at": "2026-11-12T12:13:16.675Z",
-      "title": "#Flutter# #独立开发# #远程工作# #程序员兼职#",
-      "url": "https://eleduck.com/posts/qzf1D5",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:18.202Z",
-      "title": "【全职远程】12K–15K/月｜Product Designer 产品设计师｜AI 短剧创作工具｜3–5 年经验",
-      "url": "https://eleduck.com/posts/Ygf2L0",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:19.735Z",
-      "title": "杭州｜客户成功经理（CSM / 跨境业务）",
-      "url": "https://eleduck.com/posts/rdf3yV",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T12:13:21.287Z",
-      "title": "Claude Code 的 concise 模式：Opus 4.8 时如沐春风，Opus 5.5 后自造词频出，我改回了 default",
-      "url": "https://eleduck.com/posts/a4fbgN",
-      "source": "电鸭社区",
-      "score": 0
-    },
     {
       "at": "2026-11-12T21:18:54.209Z",
       "title": "杭州 AI 短剧初创招人 算法-agent-全栈",
@@ -2099,6 +2071,34 @@
       "title": "做AI Agent时，如何处理大模型响应期间的业务状态变化？",
       "url": "https://eleduck.com/posts/dDfp58",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T12:25:25.984Z",
+      "title": "Ubuntu Linux Kernel Test Engineer",
+      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T12:25:25.985Z",
+      "title": "Senior+ Backend Software Engineer - Asia",
+      "url": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T12:25:25.986Z",
+      "title": "NVIDIA: AI Natives Sales Account Manager - UK",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-ai-natives-sales-account-manager-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-17T12:25:25.987Z",
+      "title": "Redwood Logistics: Vice President – Supply Chain Engineering",
+      "url": "https://weworkremotely.com/remote-jobs/redwood-logistics-vice-president-supply-chain-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
       "score": null
     }
   ]
