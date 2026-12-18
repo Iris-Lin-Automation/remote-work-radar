@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-17T23:21:11.754Z",
+  "updatedAt": "2026-12-18T04:00:28.521Z",
   "jobs": [
-    {
-      "at": "2026-11-12T21:19:00.201Z",
-      "title": "[志愿搬运/远程兼职] 招聘线上兼职！国家旅游文创中心在线摇人",
-      "url": "https://eleduck.com/posts/Ygf2LL",
-      "source": "电鸭社区",
-      "score": 0
-    },
-    {
-      "at": "2026-11-12T21:19:01.680Z",
-      "title": "Regional BDR Team Manager",
-      "url": "https://jobicy.com/jobs/161694-regional-bdr-team-manager",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
     {
       "at": "2026-11-12T21:19:03.170Z",
       "title": "FinOps Data Engineer",
@@ -2099,6 +2085,20 @@
       "title": "Sovereign AI Lead, Europe & UK",
       "url": "https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264",
       "source": "Ashby·Perplexity",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T04:00:28.519Z",
+      "title": "[上海] YASO（A 轮外企）招产品工程师 Product Engineer（AI Agent / 全栈）30-40K·13 薪",
+      "url": "https://www.v2ex.com/t/1265658",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T04:00:28.521Z",
+      "title": "北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。",
+      "url": "https://www.v2ex.com/t/1265522",
+      "source": "V2EX·招聘",
       "score": null
     }
   ]

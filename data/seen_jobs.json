@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-17T23:21:11.942Z",
+  "updatedAt": "2026-12-18T04:00:28.679Z",
   "keys": [
-    "gh|https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-    "v2ex_jobs|https://www.v2ex.com/t/1260582",
-    "eleduck|https://eleduck.com/posts/njfDW3",
-    "eleduck|https://eleduck.com/posts/gYfY7j",
-    "eleduck|https://eleduck.com/posts/N0fnKj",
-    "eleduck|https://eleduck.com/posts/W9fxQ2",
-    "eleduck|https://eleduck.com/posts/Vvfapl",
-    "eleduck|https://eleduck.com/posts/ZXfBDb",
-    "eleduck|https://eleduck.com/posts/1nfO1x",
-    "jobicy|https://jobicy.com/jobs/164620-compliance-lead-japan",
-    "jobicy|https://jobicy.com/jobs/164612-binance-accelerator-program-user-communications-specialist-chinese-content",
-    "jobicy|https://jobicy.com/jobs/164609-director-of-brand-strategy",
-    "jobicy|https://jobicy.com/jobs/164602-manager-business-development-apj",
     "jobicy|https://jobicy.com/jobs/151579-customer-success-manager-iii-canberra",
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer",
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp",
@@ -2000,7 +1987,20 @@
     "opentrain|https://www.opentrain.ai/jobs/uas-and-robotics-ai-training-sme--cmxrtb7ge001g02owwudrqa1y/",
     "ashby|https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
     "ashby|https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264",
-    "ashby|https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a"
+    "ashby|https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a",
+    "v2ex_jobs|https://www.v2ex.com/t/1265658",
+    "v2ex_jobs|https://www.v2ex.com/t/1265586",
+    "v2ex_jobs|https://www.v2ex.com/t/1265522",
+    "eleduck|https://eleduck.com/posts/4lfnJ1",
+    "eleduck|https://eleduck.com/posts/BafvnA",
+    "eleduck|https://eleduck.com/posts/laf7q9",
+    "eleduck|https://eleduck.com/posts/EQfZ01",
+    "eleduck|https://eleduck.com/posts/L5fAkx",
+    "eleduck|https://eleduck.com/posts/njfk1R",
+    "eleduck|https://eleduck.com/posts/gYf3vp",
+    "eleduck|https://eleduck.com/posts/98f3Yx",
+    "eleduck|https://eleduck.com/posts/yGfZza",
+    "opentrain|https://www.opentrain.ai/jobs/engineering-and-design-ai-evaluation-expert--cmxs76uml000j08jkp0bat5zv/"
   ],
   "lastDigestDate": "2026-12-18"
 }
