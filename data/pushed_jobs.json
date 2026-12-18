@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-18T10:27:50.724Z",
+  "updatedAt": "2026-12-18T17:25:28.169Z",
   "jobs": [
-    {
-      "at": "2026-11-12T21:19:09.151Z",
-      "title": "Senior Accountant",
-      "url": "https://jobicy.com/jobs/161688-senior-accountant-10",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T21:19:10.639Z",
-      "title": "Senior Engineering Manager, Consumer / New Verticals",
-      "url": "https://jobicy.com/jobs/161687-senior-engineering-manager-consumer-new-verticals",
-      "source": "Jobicy·APAC",
-      "score": 0
-    },
     {
       "at": "2026-11-12T21:19:12.123Z",
       "title": "Manager of Enterprise Open Source Sales Team",
@@ -2099,6 +2085,20 @@
       "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
       "url": "https://www.v2ex.com/t/1265782",
       "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T17:25:28.168Z",
+      "title": "实战复盘：用 Python/Node.js + MCP 搭建可控费、可回滚的 AI 客服与业务自动化流水线（附在线 Demo）",
+      "url": "https://eleduck.com/posts/74f1gl",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T17:25:28.169Z",
+      "title": "寻找长期技术合伙人｜SEO优化、网络安全、软件开发｜前期资金支持＋项目分红",
+      "url": "https://eleduck.com/posts/QZfjy7",
+      "source": "电鸭社区",
       "score": null
     }
   ]
