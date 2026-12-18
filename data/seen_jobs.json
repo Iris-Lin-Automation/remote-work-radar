@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-18T04:00:28.679Z",
+  "updatedAt": "2026-12-18T10:27:50.896Z",
   "keys": [
-    "jobicy|https://jobicy.com/jobs/151579-customer-success-manager-iii-canberra",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/coinbase-finance-strategy-analyst-product",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-commercial-compliance-analyst",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector",
-    "wwr_backend|https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer",
-    "wwr_product|https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-ai-foundations",
-    "wwr_product|https://weworkremotely.com/remote-jobs/twilio-executive-business-partner",
-    "wwr_product|https://weworkremotely.com/remote-jobs/pinterest-senior-technical-program-manager-infrastructure",
     "v2ex_jobs|https://www.v2ex.com/t/1260615",
     "eleduck|https://eleduck.com/posts/x0fXRm",
     "eleduck|https://eleduck.com/posts/JpfVWd",
@@ -2000,7 +1988,19 @@
     "eleduck|https://eleduck.com/posts/gYf3vp",
     "eleduck|https://eleduck.com/posts/98f3Yx",
     "eleduck|https://eleduck.com/posts/yGfZza",
-    "opentrain|https://www.opentrain.ai/jobs/engineering-and-design-ai-evaluation-expert--cmxs76uml000j08jkp0bat5zv/"
+    "opentrain|https://www.opentrain.ai/jobs/engineering-and-design-ai-evaluation-expert--cmxs76uml000j08jkp0bat5zv/",
+    "v2ex_jobs|https://www.v2ex.com/t/1265782",
+    "eleduck|https://eleduck.com/posts/jAf8kd",
+    "eleduck|https://eleduck.com/posts/b2f4k5",
+    "eleduck|https://eleduck.com/posts/x0fmYB",
+    "eleduck|https://eleduck.com/posts/mbf0XE",
+    "eleduck|https://eleduck.com/posts/2Lfxo7",
+    "eleduck|https://eleduck.com/posts/W9fpYR",
+    "jobicy|https://jobicy.com/jobs/162979-platform-engineer-compute",
+    "jobicy|https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
+    "jobicy|https://jobicy.com/jobs/150701-part-time-virtual-travel-assistant-affiliate-recruiter-management",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/trm-labs-senior-ai-automation-engineer-talent?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "ashby|https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507"
   ],
   "lastDigestDate": "2026-12-18"
 }

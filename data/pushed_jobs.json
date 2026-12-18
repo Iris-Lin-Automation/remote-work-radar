@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-18T04:00:28.521Z",
+  "updatedAt": "2026-12-18T10:27:50.724Z",
   "jobs": [
-    {
-      "at": "2026-11-12T21:19:03.170Z",
-      "title": "FinOps Data Engineer",
-      "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T21:19:04.678Z",
-      "title": "Partner Sales Manager - IHV Alliances",
-      "url": "https://jobicy.com/jobs/161692-partner-sales-manager-ihv-alliances",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T21:19:06.159Z",
-      "title": "Product Manager - Auth",
-      "url": "https://jobicy.com/jobs/161691-product-manager-auth",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T21:19:07.662Z",
-      "title": "Partner Sales Director - IHV Alliances",
-      "url": "https://jobicy.com/jobs/161689-partner-sales-director-ihv-alliances",
-      "source": "Jobicy·APAC",
-      "score": 20
-    },
     {
       "at": "2026-11-12T21:19:09.151Z",
       "title": "Senior Accountant",
@@ -2098,6 +2070,34 @@
       "at": "2026-12-18T04:00:28.521Z",
       "title": "北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。",
       "url": "https://www.v2ex.com/t/1265522",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T10:27:50.721Z",
+      "title": "Platform Engineer - Compute",
+      "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T10:27:50.722Z",
+      "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
+      "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T10:27:50.723Z",
+      "title": "TRM Labs: Senior AI Automation Engineer - Talent",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-ai-automation-engineer-talent?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-18T10:27:50.724Z",
+      "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
+      "url": "https://www.v2ex.com/t/1265782",
       "source": "V2EX·招聘",
       "score": null
     }
