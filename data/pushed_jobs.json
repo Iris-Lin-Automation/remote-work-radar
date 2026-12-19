@@ -1,69 +1,6 @@
 {
-  "updatedAt": "2026-12-19T13:52:30.405Z",
+  "updatedAt": "2026-12-19T18:07:43.618Z",
   "jobs": [
-    {
-      "at": "2026-11-12T21:19:15.137Z",
-      "title": "Head of Ecosystem",
-      "url": "https://jobicy.com/jobs/161683-head-of-ecosystem",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T21:19:16.670Z",
-      "title": "Linux Cryptography and Security Engineer",
-      "url": "https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T21:19:18.225Z",
-      "title": "Engineering Manager - MLOps & Analytics",
-      "url": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
-      "source": "Jobicy·APAC",
-      "score": 12
-    },
-    {
-      "at": "2026-11-12T21:19:19.715Z",
-      "title": "Cigna Healthcare: Clinical Program Senior Advisor - Remote - Express Scripts (Academic Detailing)",
-      "url": "https://weworkremotely.com/remote-jobs/cigna-healthcare-clinical-program-senior-advisor-remote-express-scripts-academic-detailing",
-      "source": "WWR·开发",
-      "score": 0
-    },
-    {
-      "at": "2026-11-16T14:52:02.067Z",
-      "title": "Chief Information Security Officer",
-      "url": "https://jobicy.com/jobs/153270-chief-information-security-officer-2",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.068Z",
-      "title": "Senior+ Backend Software Engineer - Asia",
-      "url": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.070Z",
-      "title": "Ubuntu Linux Kernel Test Engineer",
-      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.071Z",
-      "title": "AI Automation Engineer",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829033002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.072Z",
-      "title": "AI Engineer - FDE (Forward Deployed Engineer)",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8574655002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
     {
       "at": "2026-11-16T14:52:02.073Z",
       "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
@@ -2098,6 +2035,69 @@
       "at": "2026-12-19T13:52:30.405Z",
       "title": "20多年的独立开发者,48岁了今年特别难,还能有工作吗?",
       "url": "https://eleduck.com/posts/XNf1xK",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.612Z",
+      "title": "Conversion Rate Optimization Specialist",
+      "url": "https://jobicy.com/jobs/170028-conversion-rate-optimization-specialist",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.613Z",
+      "title": "Marketing Copywriter",
+      "url": "https://jobicy.com/jobs/170024-marketing-copywriter",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.614Z",
+      "title": "Experienced Social and Community Engagement Manager",
+      "url": "https://jobicy.com/jobs/170019-experienced-social-and-community-engagement-manager",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.615Z",
+      "title": "Staff Solutions Architect, Australia",
+      "url": "https://jobicy.com/jobs/170018-staff-solutions-architect-australia",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.615Z",
+      "title": "Regional Sales Director ANZ",
+      "url": "https://jobicy.com/jobs/170011-regional-sales-director-anz",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.616Z",
+      "title": "Creator & Social Marketing Manager",
+      "url": "https://jobicy.com/jobs/170004-creator-social-marketing-manager",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.617Z",
+      "title": "Marketing Services Sales Specialist",
+      "url": "https://jobicy.com/jobs/170002-marketing-services-sales-specialist",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.617Z",
+      "title": "The Nielsen Company: IT Support Specialist II",
+      "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-it-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-19T18:07:43.618Z",
+      "title": "分享个刚上线的小项目 FearlessOps（顺便接点数据/AI 自动化轻定制）",
+      "url": "https://eleduck.com/posts/DjfYA8",
       "source": "电鸭社区",
       "score": null
     }
