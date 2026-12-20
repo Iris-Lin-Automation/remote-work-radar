@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-19T18:07:43.618Z",
+  "updatedAt": "2026-12-20T09:56:11.947Z",
   "jobs": [
-    {
-      "at": "2026-11-16T14:52:02.073Z",
-      "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.074Z",
-      "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8760167002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.076Z",
-      "title": "AI Forward Deployed Engineer",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.077Z",
-      "title": "Applied AI Architect",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.078Z",
-      "title": "Applied AI Engineer",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.079Z",
-      "title": "Director, Marketing Strategy and AI Transformation",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735590002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
     {
       "at": "2026-11-16T14:52:02.080Z",
       "title": "Evergreen - AI Engineer, AI FDE",
@@ -2099,6 +2057,48 @@
       "title": "分享个刚上线的小项目 FearlessOps（顺便接点数据/AI 自动化轻定制）",
       "url": "https://eleduck.com/posts/DjfYA8",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-20T09:56:11.943Z",
+      "title": "Senior Manager, Strategic Accounts Asia",
+      "url": "https://jobicy.com/jobs/163301-senior-manager-strategic-accounts-asia",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-20T09:56:11.944Z",
+      "title": "Senior Account Executive",
+      "url": "https://jobicy.com/jobs/163299-senior-account-executive-17",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-20T09:56:11.945Z",
+      "title": "Site Reliability Engineer (Australia, Remote)",
+      "url": "https://jobicy.com/jobs/163297-site-reliability-engineer-australia-remote",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-20T09:56:11.945Z",
+      "title": "Google Ads Specialist",
+      "url": "https://jobicy.com/jobs/163209-google-ads-specialist",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-20T09:56:11.946Z",
+      "title": "Video Editor",
+      "url": "https://jobicy.com/jobs/163217-video-editor-3",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-20T09:56:11.947Z",
+      "title": "Safety Specialist/Safety Lead",
+      "url": "https://jobicy.com/jobs/155910-safety-specialist-safety-lead",
+      "source": "Jobicy·APAC",
       "score": null
     }
   ]
