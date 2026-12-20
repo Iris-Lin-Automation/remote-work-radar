@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-20T15:34:13.133Z",
+  "updatedAt": "2026-12-20T19:47:33.119Z",
   "jobs": [
-    {
-      "at": "2026-11-16T14:52:02.083Z",
-      "title": "招聘：急需：有开发想转 AI 质量评估的没？20-35K（AI 评测）",
-      "url": "https://www.v2ex.com/t/1257482",
-      "source": "V2EX·招聘",
-      "score": null
-    },
     {
       "at": "2026-11-16T14:52:02.084Z",
       "title": "远程居家办公-后端技术负责人 (API Platform)35K-65K 13薪",
@@ -2099,6 +2092,13 @@
       "title": "覆盖 100+ 表、SQL 准确率 79%：一个新能源运营 ChatBI 的落地复盘",
       "url": "https://eleduck.com/posts/Gzfq7g",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-20T19:47:33.119Z",
+      "title": "Senior Engineering Manager",
+      "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+      "source": "Jobicy·APAC",
       "score": null
     }
   ]
