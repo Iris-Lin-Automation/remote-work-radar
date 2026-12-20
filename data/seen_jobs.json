@@ -1,9 +1,6 @@
 {
-  "updatedAt": "2026-12-19T22:47:13.575Z",
+  "updatedAt": "2026-12-20T03:45:19.463Z",
   "keys": [
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/coinbase-head-of-kyc",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
     "wwr_devops|https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international",
     "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist",
     "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-implementation-engineer",
@@ -2000,7 +1997,10 @@
     "eleduck|https://eleduck.com/posts/mbf04E",
     "eleduck|https://eleduck.com/posts/K7fxBJ",
     "yw_ops|https://yuancheng.work/7755.html",
-    "yw_sales|https://yuancheng.work/7756.html"
+    "yw_sales|https://yuancheng.work/7756.html",
+    "opentrain|https://www.opentrain.ai/jobs/engineering-machine-learning-expert--cmxuv6tzg002908l86cy6tl7x/",
+    "opentrain|https://www.opentrain.ai/jobs/earth-science-machine-learning-expert--cmxuv6tvm002708l8zj6cqizt/",
+    "opentrain|https://www.opentrain.ai/jobs/applied-mathematics-machine-learning-expert--cmxuv6tq8002508l82nsyey89/"
   ],
   "lastDigestDate": "2026-12-20"
 }
