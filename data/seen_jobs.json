@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-20T09:56:12.103Z",
+  "updatedAt": "2026-12-20T15:34:13.305Z",
   "keys": [
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/beyondtrust-sr-site-reliability-engineer",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/turner-townsend-risk-manager-aviation-construction",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/ping-identity-senior-director-site-reliability-engineering",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/ping-identity-senior-director-gtm-solutions",
     "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-it-support-specialist-tier-2",
     "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-inside-sales-representative-mm-emea-pam",
     "wwr_devops|https://weworkremotely.com/remote-jobs/nielseniq-principal-software-engineer",
@@ -2000,7 +1990,17 @@
     "jobicy|https://jobicy.com/jobs/163217-video-editor-3",
     "jobicy|https://jobicy.com/jobs/155910-safety-specialist-safety-lead",
     "jobicy|https://jobicy.com/jobs/146254-atlassian-administrator-1726",
-    "opentrain|https://www.opentrain.ai/jobs/software-engineering--cmxv3o9ry000108l3k43l2zdb/"
+    "opentrain|https://www.opentrain.ai/jobs/software-engineering--cmxv3o9ry000108l3k43l2zdb/",
+    "v2ex_jobs|https://www.v2ex.com/t/1266086",
+    "eleduck|https://eleduck.com/posts/Gzfq7g",
+    "eleduck|https://eleduck.com/posts/wwfOyE",
+    "jobicy|https://jobicy.com/jobs/170171-senior-solutions-architect-south-korea",
+    "jobicy|https://jobicy.com/jobs/170167-senior-solutions-architect-japan-2",
+    "jobicy|https://jobicy.com/jobs/170133-data-lead",
+    "jobicy|https://jobicy.com/jobs/170123-senior-institutional-business-development",
+    "jobicy|https://jobicy.com/jobs/170119-team-lead-accounts-payable",
+    "jobicy|https://jobicy.com/jobs/170098-senior-account-executive-asean",
+    "jobicy|https://jobicy.com/jobs/170090-senior-account-executive-japan"
   ],
   "lastDigestDate": "2026-12-20"
 }
