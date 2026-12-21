@@ -1,55 +1,6 @@
 {
-  "updatedAt": "2026-12-21T04:03:42.820Z",
+  "updatedAt": "2026-12-21T14:19:02.334Z",
   "jobs": [
-    {
-      "at": "2026-11-16T14:52:02.085Z",
-      "title": "【全职远程】AI 软件工程师-- 巴黎 AI 创业公司 Prestance",
-      "url": "https://eleduck.com/posts/R3fvNA",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T14:52:02.087Z",
-      "title": "寻找熟悉 n8n / Dify 的全栈自动化开发伙伴（海外 B2B 项目协作）单笔：2500-8000",
-      "url": "https://eleduck.com/posts/oQfR8L",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.187Z",
-      "title": "WeVote: Director of Content Strategy",
-      "url": "https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.188Z",
-      "title": "True Talent Solutions Partners: Senior Software Engineer, Customer Studio Backend",
-      "url": "https://weworkremotely.com/remote-jobs/true-talent-solutions-partners-senior-software-engineer-customer-studio-backend",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.189Z",
-      "title": "Sanctuary Computer: Head of Technology",
-      "url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.190Z",
-      "title": "DL Remote: Microsoft Endpoint / Intune Consultant",
-      "url": "https://weworkremotely.com/remote-jobs/dl-remote-microsoft-endpoint-intune-consultant",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.191Z",
-      "title": "GoMining: Senior DevOps / Platform Engineer - GCP",
-      "url": "https://weworkremotely.com/remote-jobs/gomining-senior-devops-platform-engineer-gcp",
-      "source": "WWR·DevOps",
-      "score": null
-    },
     {
       "at": "2026-11-16T23:58:58.192Z",
       "title": "EPAM Systems: Senior DevOps Engineer (DHDP)",
@@ -2099,6 +2050,55 @@
       "title": "Part-Time Bookkeeper & Job Costing Assistant (UK Removals Company)",
       "url": "https://jobicy.com/jobs/170198-part-time-bookkeeper-job-costing-assistant-uk-removals-company",
       "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T14:19:02.325Z",
+      "title": "上海游戏公司招 系统运维专家（中间件方向）",
+      "url": "https://www.v2ex.com/t/1266303",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T14:19:02.327Z",
+      "title": "[内推]20261221 渣打银行 广州 & 天津 | 73 个在招岗位",
+      "url": "https://www.v2ex.com/t/1266279",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T14:19:02.328Z",
+      "title": "Python 落地 4,300+ 复杂约束排课引擎：三层架构与测试复盘（脱敏）",
+      "url": "https://eleduck.com/posts/Jpfw8J",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T14:19:02.329Z",
+      "title": "【已结束】【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议",
+      "url": "https://eleduck.com/posts/gYf3d3",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T14:19:02.332Z",
+      "title": "南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职",
+      "url": "https://eleduck.com/posts/VvfkAV",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T14:19:02.334Z",
+      "title": "Binky招聘全职远程工作AI 开发工程师（前端/全栈）",
+      "url": "https://yuancheng.work/7739.html",
+      "source": "远程.work·开发",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T14:19:02.334Z",
+      "title": "Yuice Labs招聘全职远程工作Senior Blockchain Engineer",
+      "url": "https://yuancheng.work/7735.html",
+      "source": "远程.work·开发",
       "score": null
     }
   ]
