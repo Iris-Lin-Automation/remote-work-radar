@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-21T14:19:02.334Z",
+  "updatedAt": "2026-12-21T22:50:51.693Z",
   "jobs": [
-    {
-      "at": "2026-11-16T23:58:58.192Z",
-      "title": "EPAM Systems: Senior DevOps Engineer (DHDP)",
-      "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer-dhdp",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.193Z",
-      "title": "Bloomreach: Staff DevOps Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/bloomreach-staff-devops-engineer",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.194Z",
-      "title": "AI Agent Evaluator",
-      "url": "https://www.opentrain.ai/jobs/ai-agent-evaluator--cmwjfx0rk004108i3klmd5o92/",
-      "source": "OpenTrain",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.195Z",
-      "title": "remote 算法工程师（偏重 TTS 真人语音合成方向）22K-35k 算法工程师（偏重生图生视频 & 人物一致性方向）22K-35k",
-      "url": "https://www.v2ex.com/t/1257560",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-16T23:58:58.196Z",
-      "title": "社媒获客运营专家",
-      "url": "https://eleduck.com/posts/74f8YK",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-11-17T07:43:22.971Z",
       "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
@@ -2099,6 +2064,41 @@
       "title": "Yuice Labs招聘全职远程工作Senior Blockchain Engineer",
       "url": "https://yuancheng.work/7735.html",
       "source": "远程.work·开发",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T22:50:51.687Z",
+      "title": "Twilio: Senior Director, GTM Enablement",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-director-gtm-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T22:50:51.689Z",
+      "title": "GitLab: Staff Backend Engineer (Go), Application Lifestyle",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T22:50:51.690Z",
+      "title": "SGS: Quality Engineering Lead",
+      "url": "https://weworkremotely.com/remote-jobs/sgs-quality-engineering-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T22:50:51.692Z",
+      "title": "Okta: Staff Product Manager",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WWR·产品",
+      "score": null
+    },
+    {
+      "at": "2026-12-21T22:50:51.693Z",
+      "title": "agiloft: Staff DevOps Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/agiloft-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WWR·产品",
       "score": null
     }
   ]

@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-21T14:19:02.499Z",
+  "updatedAt": "2026-12-21T22:50:52.180Z",
   "keys": [
-    "jobicy|https://jobicy.com/jobs/157980-ads-quality-rater-korean",
-    "jobicy|https://jobicy.com/jobs/157987-ads-quality-rater-thai-thailand",
-    "jobicy|https://jobicy.com/jobs/157983-manager-technical-account-management-2",
-    "jobicy|https://jobicy.com/jobs/157982-customer-success-specialist-6",
-    "jobicy|https://jobicy.com/jobs/157947-ai-trainers-network-cantonese",
-    "jobicy|https://jobicy.com/jobs/157953-ai-trainers-network-cebuano",
-    "jobicy|https://jobicy.com/jobs/157941-ai-trainers-network-burmese",
-    "jobicy|https://jobicy.com/jobs/151890-customer-success-team-manager",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer",
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada",
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada",
@@ -2000,7 +1990,17 @@
     "wwr_product|https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/thomson-reuters-director-technology-partner-architecture-solutions-legal?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/thomson-reuters-practice-innovation-advisor-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "wwr_product|https://weworkremotely.com/remote-jobs/syneos-health-regulatory-labelling-product-lead-regulatory-consultant-in-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+    "wwr_product|https://weworkremotely.com/remote-jobs/syneos-health-regulatory-labelling-product-lead-regulatory-consultant-in-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "eleduck|https://eleduck.com/posts/rdf8E5",
+    "eleduck|https://eleduck.com/posts/jAf8Nj",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/twilio-senior-director-gtm-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/sgs-quality-engineering-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "wwr_devops|https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-tola?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "wwr_product|https://weworkremotely.com/remote-jobs/okta-staff-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "wwr_product|https://weworkremotely.com/remote-jobs/agiloft-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "gh|https://job-boards.greenhouse.io/gitlab/jobs/8987314002"
   ],
-  "lastDigestDate": "2026-12-21"
+  "lastDigestDate": "2026-12-22"
 }
