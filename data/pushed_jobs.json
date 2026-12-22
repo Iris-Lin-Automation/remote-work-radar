@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-22T05:39:46.483Z",
+  "updatedAt": "2026-12-22T13:31:33.756Z",
   "jobs": [
-    {
-      "at": "2026-11-17T07:43:22.984Z",
-      "title": "Applied AI Agent Evaluation Research Engineer",
-      "url": "https://www.opentrain.ai/jobs/applied-ai-agent-evaluation-research-engineer--cmwkasv3n00ea08l6v73yulm6/",
-      "source": "OpenTrain",
-      "score": null
-    },
-    {
-      "at": "2026-11-17T07:43:22.985Z",
-      "title": "Forward Deployed Engineer",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8921476002",
-      "source": "Greenhouse·Databricks",
-      "score": null
-    },
-    {
-      "at": "2026-11-17T07:43:22.986Z",
-      "title": "[杭州] 全栈工程师（内部平台）",
-      "url": "https://www.v2ex.com/t/1257643",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-17T07:43:22.987Z",
-      "title": "Superside招聘全职远程工作高级绩效策略师",
-      "url": "https://yuancheng.work/7328.html",
-      "source": "远程.work·市场",
-      "score": null
-    },
     {
       "at": "2026-11-17T17:23:49.570Z",
       "title": "Platform Engineer - Compute",
@@ -2099,6 +2071,34 @@
       "title": "toogeza招聘全职远程工作营销与数据分析师",
       "url": "https://yuancheng.work/7773.html",
       "source": "远程.work·市场",
+      "score": null
+    },
+    {
+      "at": "2026-12-22T13:31:33.696Z",
+      "title": "欧美 Web 全栈工程师 - 人需要在杭州",
+      "url": "https://www.v2ex.com/t/1266642",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-22T13:31:33.727Z",
+      "title": "AI Agent 生产落地时，工具检索和上下文压缩怎么评测才不流于 demo？",
+      "url": "https://eleduck.com/posts/R3f5zz",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-22T13:31:33.729Z",
+      "title": "从 0 落地零构建少儿英语互动工作台：iOS 微信音频解锁、边缘无落盘代理与工程边界复盘",
+      "url": "https://eleduck.com/posts/mbf0L4",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-22T13:31:33.756Z",
+      "title": "workBuddy的获客线索类的skill，小白能自己做出来吗？还是说自带的也可以用呢？",
+      "url": "https://eleduck.com/posts/N0fqyn",
+      "source": "电鸭社区",
       "score": null
     }
   ]
