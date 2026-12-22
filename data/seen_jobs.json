@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-22T13:31:33.921Z",
+  "updatedAt": "2026-12-22T20:13:36.441Z",
   "keys": [
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-credit-and-lending-ml",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/sezzle-privacy-manager",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-strategy-manager-iii",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/stripe-engineering-manager-stream-analytics",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
-    "wwr_backend|https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering",
-    "wwr_backend|https://weworkremotely.com/remote-jobs/reddit-engineering-manager-brand-safety-verification",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-manager-gtm-governance",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/mantech-devops-engineer",
-    "wwr_product|https://weworkremotely.com/remote-jobs/grafana-labs-manager-solutions-engineering-west-coast-remote",
     "wwr_product|https://weworkremotely.com/remote-jobs/reddit-manager-emea-community-contract",
     "opentrain|https://www.opentrain.ai/jobs/internal-medicine-physician-for-medical-ai-evaluation--cmx40yjjs000f08l8mssvowyj/",
     "opentrain|https://www.opentrain.ai/jobs/oncology-ai-evaluation-expert--cmx40yiz0000508l8i0iosn2r/",
@@ -2000,7 +1985,22 @@
     "wwr_product|https://weworkremotely.com/remote-jobs/reddit-staff-machine-learning-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/oura-business-manager-product-pricing-forecasting?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "gh|https://job-boards.greenhouse.io/gitlab/jobs/8950620002"
+    "gh|https://job-boards.greenhouse.io/gitlab/jobs/8950620002",
+    "v2ex_jobs|https://www.v2ex.com/t/1266775",
+    "eleduck|https://eleduck.com/posts/74f1Bm",
+    "eleduck|https://eleduck.com/posts/pqfyOQ",
+    "eleduck|https://eleduck.com/posts/qzfRG9",
+    "jobicy|https://jobicy.com/jobs/170500-coupa-post-production-support-pps-manager",
+    "jobicy|https://jobicy.com/jobs/170499-product-operations-manager",
+    "jobicy|https://jobicy.com/jobs/170489-customer-success-manager-fixed-term-parental-leave-coverage",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/vultr-manager-forward-deployed-engineering-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/hopper-senior-it-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "wwr_devops|https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "wwr_product|https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "wwr_product|https://weworkremotely.com/remote-jobs/nvidia-global-account-manager-developer-relations-google?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "opentrain|https://www.opentrain.ai/jobs/outpatient-coding-ai-reviewer--cmxz00b37000u08kuidi801wq/",
+    "opentrain|https://www.opentrain.ai/jobs/inpatient-coding-ai-evaluator--cmxz00anu000k08kukdhfhxym/"
   ],
-  "lastDigestDate": "2026-12-22"
+  "lastDigestDate": "2026-12-23"
 }
