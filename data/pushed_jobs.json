@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-22T20:13:35.916Z",
+  "updatedAt": "2026-12-23T01:57:35.611Z",
   "jobs": [
-    {
-      "at": "2026-11-18T00:34:34.821Z",
-      "title": "Careerflow.ai: Code Reviewer - C++/C# (LATAM)",
-      "url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T00:34:34.822Z",
-      "title": "Careerflow.ai: Code Reviewer - Golang",
-      "url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T00:34:34.823Z",
-      "title": "Elvoro: AI Creative Engineer (Social Media)",
-      "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media",
-      "source": "WWR·后端",
-      "score": null
-    },
     {
       "at": "2026-11-18T00:34:34.823Z",
       "title": "Fullstack Engineer, Source Code: Repository Services (Ruby) ",
@@ -2098,6 +2077,27 @@
       "at": "2026-12-22T20:13:35.916Z",
       "title": "NVIDIA: Global Account Manager, Developer Relations - Google",
       "url": "https://weworkremotely.com/remote-jobs/nvidia-global-account-manager-developer-relations-google?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WWR·产品",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T01:57:35.609Z",
+      "title": "TTEC Digital: Senior Manager, Data Engineering",
+      "url": "https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T01:57:35.610Z",
+      "title": "Red Hat: Strategic Accounts Manager",
+      "url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T01:57:35.611Z",
+      "title": "Priority Tax Relief: Product Manager II",
+      "url": "https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "source": "WWR·产品",
       "score": null
     }

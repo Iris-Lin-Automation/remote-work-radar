@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-22T20:13:36.441Z",
+  "updatedAt": "2026-12-23T01:57:35.793Z",
   "keys": [
-    "wwr_product|https://weworkremotely.com/remote-jobs/reddit-manager-emea-community-contract",
-    "opentrain|https://www.opentrain.ai/jobs/internal-medicine-physician-for-medical-ai-evaluation--cmx40yjjs000f08l8mssvowyj/",
-    "opentrain|https://www.opentrain.ai/jobs/oncology-ai-evaluation-expert--cmx40yiz0000508l8i0iosn2r/",
-    "opentrain|https://www.opentrain.ai/jobs/ai-evaluator--cmx3wk4fo000007ilsj46bsas/",
-    "opentrain|https://www.opentrain.ai/jobs/infectious-disease-ai-clinical-reviewer--cmx3rbbhc000b08lbd7qlpbl9/",
-    "opentrain|https://www.opentrain.ai/jobs/ai-business-scenario-consultant--cmx3pfrsy003w08i975koryp0/",
-    "gh|https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
-    "v2ex_jobs|https://www.v2ex.com/t/1261642",
-    "v2ex_jobs|https://www.v2ex.com/t/1261616",
-    "v2ex_jobs|https://www.v2ex.com/t/1261609",
     "v2ex_jobs|https://www.v2ex.com/t/1261519",
     "v2ex_jobs|https://www.v2ex.com/t/1261385",
     "v2ex_jobs|https://www.v2ex.com/t/1261349",
@@ -2000,7 +1990,17 @@
     "wwr_product|https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/nvidia-global-account-manager-developer-relations-google?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "opentrain|https://www.opentrain.ai/jobs/outpatient-coding-ai-reviewer--cmxz00b37000u08kuidi801wq/",
-    "opentrain|https://www.opentrain.ai/jobs/inpatient-coding-ai-evaluator--cmxz00anu000k08kukdhfhxym/"
+    "opentrain|https://www.opentrain.ai/jobs/inpatient-coding-ai-evaluator--cmxz00anu000k08kukdhfhxym/",
+    "eleduck|https://eleduck.com/posts/Gzfqrd",
+    "eleduck|https://eleduck.com/posts/0Xfywd",
+    "eleduck|https://eleduck.com/posts/QZfjrO",
+    "yw_mkt|https://yuancheng.work/7776.html",
+    "wwr_devops|https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "wwr_devops|https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "wwr_devops|https://weworkremotely.com/remote-jobs/unisys-system-engineer-incident-response-support-team?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "wwr_devops|https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "wwr_product|https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "wwr_product|https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   ],
   "lastDigestDate": "2026-12-23"
 }
