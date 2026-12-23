@@ -1,55 +1,6 @@
 {
-  "updatedAt": "2026-12-23T01:57:35.611Z",
+  "updatedAt": "2026-12-23T08:32:58.968Z",
   "jobs": [
-    {
-      "at": "2026-11-18T00:34:34.823Z",
-      "title": "Fullstack Engineer, Source Code: Repository Services (Ruby) ",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922427002",
-      "source": "Greenhouse·GitLab",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T00:34:34.824Z",
-      "title": "Senior Backend Engineer, Core DevOps",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
-      "source": "Greenhouse·GitLab",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T00:34:34.825Z",
-      "title": "Hardware Systems Engineer, AI Hardware",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8325834?gh_jid=8325834",
-      "source": "Greenhouse·Cloudflare",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.949Z",
-      "title": "B2B Marketing Manager (ASEAN)",
-      "url": "https://jobicy.com/jobs/153416-b2b-marketing-manager-asean",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.950Z",
-      "title": "Product Lead - Infrastructure",
-      "url": "https://jobicy.com/jobs/153453-product-lead-infrastructure",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.951Z",
-      "title": "Software Engineer - Auth",
-      "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.952Z",
-      "title": "Mantle Squad - Global",
-      "url": "https://jobicy.com/jobs/153447-mantle-squad-global",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
     {
       "at": "2026-11-18T06:34:52.954Z",
       "title": "Postgres Deployment Engineer (Nix)",
@@ -2099,6 +2050,55 @@
       "title": "Priority Tax Relief: Product Manager II",
       "url": "https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "source": "WWR·产品",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T08:32:58.963Z",
+      "title": "Data Analytics & Revenue Reporting Specialist",
+      "url": "https://jobicy.com/jobs/170710-data-analytics-revenue-reporting-specialist-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T08:32:58.964Z",
+      "title": "Account Manager (Permanent Work from home)",
+      "url": "https://jobicy.com/jobs/170605-account-manager-permanent-work-from-home",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T08:32:58.965Z",
+      "title": "Customer Insights Data Analyst (Permanent work from home)",
+      "url": "https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T08:32:58.966Z",
+      "title": "Advanced Support Specialist - Payments, Thailand",
+      "url": "https://jobicy.com/jobs/170560-advanced-support-specialist-payments-thailand-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T08:32:58.967Z",
+      "title": "Advanced Support Coach - Thailand",
+      "url": "https://jobicy.com/jobs/170525-advanced-support-coach-thailand-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T08:32:58.967Z",
+      "title": "影游商业化策划，高级产品经理",
+      "url": "https://www.v2ex.com/t/1266850",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T08:32:58.968Z",
+      "title": "做个人知识库 RAG 时踩的 3 个坑：混合检索、引用拒答、调参顺序",
+      "url": "https://eleduck.com/posts/kRfrYq",
+      "source": "电鸭社区",
       "score": null
     }
   ]
