@@ -1,62 +1,6 @@
 {
-  "updatedAt": "2026-12-23T08:32:58.968Z",
+  "updatedAt": "2026-12-23T17:01:39.760Z",
   "jobs": [
-    {
-      "at": "2026-11-18T06:34:52.954Z",
-      "title": "Postgres Deployment Engineer (Nix)",
-      "url": "https://jobicy.com/jobs/153446-postgres-deployment-engineer-nix",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.955Z",
-      "title": "AI Deployment Manager",
-      "url": "https://jobicy.com/jobs/150862-ai-deployment-manager",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.956Z",
-      "title": "Enterprise Account Executive, APAC",
-      "url": "https://jobicy.com/jobs/150867-enterprise-account-executive-apac",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.957Z",
-      "title": "Senior Customer Success Manager",
-      "url": "https://jobicy.com/jobs/149315-senior-customer-success-manager-2",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.958Z",
-      "title": "[Microsoft] AI Agent 研发实习生 - 北京",
-      "url": "https://www.v2ex.com/t/1257980",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.959Z",
-      "title": "招募人工智能方向工程师/老师兼职出题",
-      "url": "https://eleduck.com/posts/a4fb9n",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T06:34:52.961Z",
-      "title": "10 年开发，技术没退步，机会变少了",
-      "url": "https://eleduck.com/posts/JpfVQQ",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-18T09:45:35.012Z",
-      "title": "行政 HRBP 薪资（源表）：8-14K",
-      "url": "https://www.v2ex.com/t/1258038",
-      "source": "V2EX·招聘",
-      "score": null
-    },
     {
       "at": "2026-11-18T18:40:13.434Z",
       "title": "AI自动化接单实战：我用n8n给海外小企业搭自动化工作流，从0到第一单的全过程与避坑",
@@ -2098,6 +2042,62 @@
       "at": "2026-12-23T08:32:58.968Z",
       "title": "做个人知识库 RAG 时踩的 3 个坑：混合检索、引用拒答、调参顺序",
       "url": "https://eleduck.com/posts/kRfrYq",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.752Z",
+      "title": "Content Creator",
+      "url": "https://jobicy.com/jobs/170869-content-creator-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.753Z",
+      "title": "Lead Solutions Engineer",
+      "url": "https://jobicy.com/jobs/170856-lead-solutions-engineer-5",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.754Z",
+      "title": "Enterprise Sales Engineer - Singapore",
+      "url": "https://jobicy.com/jobs/170793-enterprise-sales-engineer-singapore-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.755Z",
+      "title": "GliaCell Technologies: Junior Java Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.756Z",
+      "title": "M-Files: AI Solutions Engineer - US",
+      "url": "https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.757Z",
+      "title": "Tebra: Senior Machine Learning Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.758Z",
+      "title": "LiveKit: Senior Data Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-23T17:01:39.760Z",
+      "title": "我今年38岁，全栈程序员，失业几年一直没找到出路，有没有大神帮我指定个方向？",
+      "url": "https://eleduck.com/posts/a4f4mB",
       "source": "电鸭社区",
       "score": null
     }
