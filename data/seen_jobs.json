@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-24T19:46:55.644Z",
+  "updatedAt": "2026-12-24T23:55:02.613Z",
   "keys": [
-    "eleduck|https://eleduck.com/posts/z1fBK3",
-    "eleduck|https://eleduck.com/posts/qzf1rb",
-    "eleduck|https://eleduck.com/posts/QZfLgX",
-    "eleduck|https://eleduck.com/posts/Ygf2wW",
-    "eleduck|https://eleduck.com/posts/b2fA3Y",
-    "eleduck|https://eleduck.com/posts/R3fvlx",
-    "yw_dev|https://yuancheng.work/7564.html",
-    "yw_mkt|https://yuancheng.work/7565.html",
-    "yw_other|https://yuancheng.work/7566.html",
-    "jobicy|https://jobicy.com/jobs/165964-security-engineer-8",
-    "jobicy|https://jobicy.com/jobs/165954-senior-ai-engineer-grafana-ai-ml-australia-remote",
-    "jobicy|https://jobicy.com/jobs/165953-threat-detection-analyst-japanese-speaking-required",
     "jobicy|https://jobicy.com/jobs/165561-customer-growth",
     "jobicy|https://jobicy.com/jobs/158534-online-support-representative",
     "jobicy|https://jobicy.com/jobs/158530-junior-quality-specialist",
@@ -2000,7 +1988,19 @@
     "wwr_devops|https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "wwr_devops|https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "wwr_devops|https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+    "wwr_devops|https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "eleduck|https://eleduck.com/posts/pqfyYk",
+    "eleduck|https://eleduck.com/posts/OGfqKV",
+    "yw_prod|https://yuancheng.work/7798.html",
+    "jobicy|https://jobicy.com/jobs/171274-software-engineer-21",
+    "jobicy|https://jobicy.com/jobs/171272-solutions-architect-lead-japan",
+    "jobicy|https://jobicy.com/jobs/171271-embedded-devices-software-solution-sales-manager-apac-2",
+    "jobicy|https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+    "jobicy|https://jobicy.com/jobs/171267-senior-account-executive-24",
+    "jobicy|https://jobicy.com/jobs/171263-apj-communications-lead-2",
+    "jobicy|https://jobicy.com/jobs/171231-support-engineer-apac-2",
+    "opentrain|https://www.opentrain.ai/jobs/quantum-computing-researcher-python--cmy20f4m1000a08kzbjhr61y3/",
+    "opentrain|https://www.opentrain.ai/jobs/software-engineer-mobile-app--cmy1r6zhc002y07l37z2a9w0s/"
   ],
   "lastDigestDate": "2026-12-25"
 }
