@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-24T04:57:46.507Z",
+  "updatedAt": "2026-12-24T13:17:25.765Z",
   "jobs": [
-    {
-      "at": "2026-11-19T01:43:54.715Z",
-      "title": "CX Systems & Automation Lead",
-      "url": "https://jobs.ashbyhq.com/notion/a8143379-6693-4046-b8cf-1528178d0f0f",
-      "source": "Ashby·Notion",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T01:43:54.716Z",
-      "title": "Solutions Engineer Manager  (US)",
-      "url": "https://jobs.ashbyhq.com/n8n/c24e144d-f675-4ede-aeb8-ca804953a5a6",
-      "source": "Ashby·n8n",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.268Z",
-      "title": "CircleCI: Senior Software Engineer, Query",
-      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.269Z",
-      "title": "Legion: Principal Software Engineer, DevOps",
-      "url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.271Z",
-      "title": "Airbnb: Engineering Manager, External Search & AI Optimization",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.272Z",
-      "title": "Checkr: Solutions Architect",
-      "url": "https://weworkremotely.com/remote-jobs/checkr-solutions-architect",
-      "source": "WWR·后端",
-      "score": null
-    },
     {
       "at": "2026-11-19T09:55:00.272Z",
       "title": "CircleCI: Senior Support Engineer",
@@ -2098,6 +2056,48 @@
       "at": "2026-12-24T04:57:46.507Z",
       "title": "Vibe Coding 到最后，我又干回了技术总监的活",
       "url": "https://eleduck.com/posts/W9fpN1",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T13:17:25.759Z",
+      "title": "Clinical Specialist - TAVR - AU",
+      "url": "https://jobicy.com/jobs/171022-clinical-specialist-tavr-au",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T13:17:25.760Z",
+      "title": "Vultr: Senior Network Engineer - 3rd Shift",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T13:17:25.761Z",
+      "title": "TRM Labs: Software Engineer, Marketing AI & Automation",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T13:17:25.763Z",
+      "title": "BeyondTrust: Cyber Defense Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T13:17:25.764Z",
+      "title": "Algolia: Solutions Architect",
+      "url": "https://weworkremotely.com/remote-jobs/algolia-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WWR·产品",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T13:17:25.765Z",
+      "title": "独立小云主机跑 Dify / PostgreSQL / Celery 的 4 个高频生产坑与排查清单",
+      "url": "https://eleduck.com/posts/mbf0dr",
       "source": "电鸭社区",
       "score": null
     }
