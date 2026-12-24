@@ -1,69 +1,6 @@
 {
-  "updatedAt": "2026-12-24T13:17:25.765Z",
+  "updatedAt": "2026-12-24T19:46:55.129Z",
   "jobs": [
-    {
-      "at": "2026-11-19T09:55:00.272Z",
-      "title": "CircleCI: Senior Support Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-support-engineer",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.277Z",
-      "title": "Flexport: Security Engineer, Product Security",
-      "url": "https://weworkremotely.com/remote-jobs/flexport-security-engineer-product-security",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.278Z",
-      "title": "Flexport: Security Engineer, Corporate Security",
-      "url": "https://weworkremotely.com/remote-jobs/flexport-security-engineer-corporate-security",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.279Z",
-      "title": "Jumio: Product and Project Marketing Specialist (Temp to Hire)",
-      "url": "https://weworkremotely.com/remote-jobs/jumio-product-and-project-marketing-specialist-temp-to-hire",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.281Z",
-      "title": "Typeform: Senior IT Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/typeform-senior-it-engineer",
-      "source": "WWR·产品",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.281Z",
-      "title": "LaunchDarkly: Director, People Operations",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-director-people-operations",
-      "source": "WWR·产品",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.282Z",
-      "title": "LaunchDarkly: Director, Internal AI Operations",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-director-internal-ai-operations",
-      "source": "WWR·产品",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.284Z",
-      "title": "Instacart: Bilingual Customer Experience Specialist (Spanish)",
-      "url": "https://weworkremotely.com/remote-jobs/instacart-bilingual-customer-experience-specialist-spanish",
-      "source": "WWR·产品",
-      "score": null
-    },
-    {
-      "at": "2026-11-19T09:55:00.285Z",
-      "title": "Veracode: Performance Test Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/veracode-performance-test-engineer",
-      "source": "WWR·产品",
-      "score": null
-    },
     {
       "at": "2026-11-19T09:55:00.286Z",
       "title": "[Microsoft] GPU Model Optimization 实习生 - 北京/苏州/上海",
@@ -2098,6 +2035,69 @@
       "at": "2026-12-24T13:17:25.765Z",
       "title": "独立小云主机跑 Dify / PostgreSQL / Celery 的 4 个高频生产坑与排查清单",
       "url": "https://eleduck.com/posts/mbf0dr",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.119Z",
+      "title": "Business Development Representative",
+      "url": "https://jobicy.com/jobs/171160-business-development-representative-24",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.121Z",
+      "title": "Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)",
+      "url": "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.122Z",
+      "title": "Coupa: Sr Software Engineer (Ruby on Rails or Java 5+yrs exp)",
+      "url": "https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.123Z",
+      "title": "NVIDIA: Senior Production Engineer, Object Store - DGX Cloud",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.124Z",
+      "title": "NVIDIA: Senior Distributed Software Engineer, Golang - DGX Cloud",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.125Z",
+      "title": "CrowdStrike: Incident Response Senior Consultant",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.127Z",
+      "title": "线上岗位，技术大佬看过来 后端工程师（高级/资深 Golang 开发工程师-视频播放方向） 薪资范围 30-45k · 远程 高级算法工程师 40-60k · 远程",
+      "url": "https://www.v2ex.com/t/1267386",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.128Z",
+      "title": "分析类工作现在还能做吗？还有什么可以做的？",
+      "url": "https://eleduck.com/posts/QZfj4x",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-24T19:46:55.129Z",
+      "title": "独立开发者大型企业级平台整包交付15 万起",
+      "url": "https://eleduck.com/posts/jAf8Lw",
       "source": "电鸭社区",
       "score": null
     }
