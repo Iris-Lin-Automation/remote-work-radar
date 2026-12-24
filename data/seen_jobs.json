@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-23T22:36:16.075Z",
+  "updatedAt": "2026-12-24T04:57:46.717Z",
   "keys": [
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-risk-ml",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/eversana-cloud-data-architect",
-    "wwr_backend|https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure",
-    "wwr_backend|https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-channel-account-manager-canada",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/mercury-senior-detection-and-response-engineer",
     "wwr_devops|https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
     "wwr_product|https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record",
     "wwr_product|https://weworkremotely.com/remote-jobs/6sense-vp-product-management",
@@ -2000,7 +1989,18 @@
     "wwr_product|https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/fiserv-technical-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "opentrain|https://www.opentrain.ai/jobs/ai-train--cmy05laq1000007jy7q27wftj/",
-    "gh|https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
+    "gh|https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "v2ex_jobs|https://www.v2ex.com/t/1267234",
+    "v2ex_jobs|https://www.v2ex.com/t/1267193",
+    "v2ex_jobs|https://www.v2ex.com/t/1267165",
+    "v2ex_jobs|https://www.v2ex.com/t/1267126",
+    "eleduck|https://eleduck.com/posts/W9fpN1",
+    "eleduck|https://eleduck.com/posts/Vvfknj",
+    "eleduck|https://eleduck.com/posts/3EfyWb",
+    "eleduck|https://eleduck.com/posts/ZXf82Z",
+    "eleduck|https://eleduck.com/posts/GzfqbX",
+    "eleduck|https://eleduck.com/posts/74f108",
+    "opentrain|https://www.opentrain.ai/jobs/ai-data-collector-pov-video-contributor-nigeria--cmy0qro0r000008jvmlwvdh5s/"
   ],
   "lastDigestDate": "2026-12-24"
 }
