@@ -1,62 +1,6 @@
 {
-  "updatedAt": "2026-12-25T04:44:59.448Z",
+  "updatedAt": "2026-12-25T13:06:11.667Z",
   "jobs": [
-    {
-      "at": "2026-11-21T17:07:00.324Z",
-      "title": "Reddit: Staff Product Manager, Agentic Ads Buying",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-staff-product-manager-agentic-ads-buying",
-      "source": "WWR·产品",
-      "score": null
-    },
-    {
-      "at": "2026-11-21T17:07:00.325Z",
-      "title": "[上海 11.21 岗位更新] SHEIN 内推：算法/ Java /AI Agent/安全/测试/iOS/数据/数据库， 20-90k",
-      "url": "https://www.v2ex.com/t/1258789",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-21T17:07:00.326Z",
-      "title": "前端程序员转行近三年，想重回开发工作，还有戏吗？",
-      "url": "https://eleduck.com/posts/rdf3XG",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-22T14:05:53.834Z",
-      "title": "跨境电商独立站英语客服（远程办公兼职）",
-      "url": "https://eleduck.com/posts/pqfApZ",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-22T14:05:53.835Z",
-      "title": "大模型接包三个月，聊聊差点赔进去的钱",
-      "url": "https://eleduck.com/posts/OGf1oA",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-23T14:02:17.271Z",
-      "title": "[招聘] 区块链行情开发工程师（Golang/On-Chain Data/实时计算）",
-      "url": "https://www.v2ex.com/t/1259236",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-23T14:02:17.272Z",
-      "title": "[内推]20261123 渣打银行 广州 & 天津 | 66 个在招岗位",
-      "url": "https://www.v2ex.com/t/1259153",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-23T14:02:17.273Z",
-      "title": "远程产品经理",
-      "url": "https://www.v2ex.com/t/1259130",
-      "source": "V2EX·招聘",
-      "score": null
-    },
     {
       "at": "2026-11-23T14:02:17.274Z",
       "title": "居家兼职｜电商广告图设计师｜60元/张",
@@ -2099,6 +2043,62 @@
       "title": "招募｜助听产品销售合伙人（线上兼职 / 远程，国内 + 海外均可，无底薪，差价提成）",
       "url": "https://eleduck.com/posts/74f1a8",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.657Z",
+      "title": "Founding Customer Success Manager - APAC",
+      "url": "https://jobicy.com/jobs/171448-founding-customer-success-manager-apac-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.659Z",
+      "title": "Recruiter (Global Hiring)",
+      "url": "https://jobicy.com/jobs/171426-recruiter-global-hiring-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.660Z",
+      "title": "Talent Acquisition Partner",
+      "url": "https://jobicy.com/jobs/171425-talent-acquisition-partner-4",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.661Z",
+      "title": "Global Recruiter",
+      "url": "https://jobicy.com/jobs/171424-global-recruiter-3",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.663Z",
+      "title": "Senior Manager, Revenue Operations Systems",
+      "url": "https://jobicy.com/jobs/171422-senior-manager-revenue-operations-systems-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.664Z",
+      "title": "Director of Client Engagement",
+      "url": "https://jobicy.com/jobs/171371-director-of-client-engagement",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.665Z",
+      "title": "CrowdStrike: CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T13:06:11.667Z",
+      "title": "Ping Identity: Technical Trainer",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
       "score": null
     }
   ]
