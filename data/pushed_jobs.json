@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-25T13:06:11.667Z",
+  "updatedAt": "2026-12-25T19:34:16.276Z",
   "jobs": [
-    {
-      "at": "2026-11-23T14:02:17.274Z",
-      "title": "居家兼职｜电商广告图设计师｜60元/张",
-      "url": "https://eleduck.com/posts/x0fX09",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-23T14:02:17.276Z",
-      "title": "【全职远程】20K-25K_全栈工程师_SaaS_Chatbot智能工作流",
-      "url": "https://eleduck.com/posts/v5fYrY",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-11-23T14:02:17.277Z",
       "title": "Sous Labs招聘项目远程工作AI 开源项目 Demo 开发者",
@@ -2099,6 +2085,20 @@
       "title": "Ping Identity: Technical Trainer",
       "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T19:34:16.275Z",
+      "title": "Network Engineer",
+      "url": "https://jobicy.com/jobs/171579-network-engineer-4",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-25T19:34:16.276Z",
+      "title": "40w–100w 人民币，AI全栈系统架构工程师（B 端，美国物流 SaaS）",
+      "url": "https://eleduck.com/posts/YgfrWZ",
+      "source": "电鸭社区",
       "score": null
     }
   ]
