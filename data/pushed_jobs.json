@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:38:32.103Z",
+  "updatedAt": "2026-12-26T23:24:05.181Z",
   "jobs": [
-    {
-      "at": "2026-11-25T21:05:57.418Z",
-      "title": "[北京五道口][500 元/天] VAST（Tripo）招 AI 全栈研发实习生，做运营工具和 Agent",
-      "url": "https://www.v2ex.com/t/1259822",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-25T21:05:57.419Z",
-      "title": "AI Agent编排和Agent平台化讨论",
-      "url": "https://eleduck.com/posts/74f8bk",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-11-25T21:05:57.420Z",
       "title": "[新加坡·深圳·香港] 头部WEB3公司招聘 · UI设计师（AI工作流方向）",
@@ -2099,6 +2085,20 @@
       "title": "招聘：作品美化 Agent 工程师",
       "url": "https://www.v2ex.com/t/1267857",
       "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T23:24:05.180Z",
+      "title": "Service Desk Technician Tier 1",
+      "url": "https://jobicy.com/jobs/171912-service-desk-technician-tier-1",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T23:24:05.181Z",
+      "title": "Senior Sales Manager (NSW)",
+      "url": "https://jobicy.com/jobs/171884-senior-sales-manager-nsw-2",
+      "source": "Jobicy·APAC",
       "score": null
     }
   ]
