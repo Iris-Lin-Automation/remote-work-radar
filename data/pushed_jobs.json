@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-26T12:29:06.548Z",
+  "updatedAt": "2026-12-26T18:38:32.103Z",
   "jobs": [
-    {
-      "at": "2026-11-24T14:34:11.629Z",
-      "title": "[远程] [30K–45K] AIPower 招全栈工程师｜虚拟卡 / Online Banking / AI Agent 支付",
-      "url": "https://eleduck.com/posts/L5f0LJ",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-25T00:22:24.775Z",
-      "title": "Agent编排和Agent平台化讨论",
-      "url": "https://eleduck.com/posts/pqfAGy",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-25T10:53:53.962Z",
-      "title": "[上海/深圳] 数据安全客户成功经理-CSM（To B 数据安全安全/零信任方向）",
-      "url": "https://www.v2ex.com/t/1259710",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-25T10:53:53.963Z",
-      "title": "招聘： 资深合规 / 合规专家、资深产品/产品负责人、资深运营/运营负责人、资深商务/商务合作负责人",
-      "url": "https://www.v2ex.com/t/1259704",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-25T10:53:53.965Z",
-      "title": "远程海外数据录入全职/兼职均可,有 it 基础,长期稳定工作,平均 4k-12k/月",
-      "url": "https://eleduck.com/posts/laf5LK",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-25T10:53:53.966Z",
-      "title": "指导注册登录各种账号（包括跨境电商）",
-      "url": "https://eleduck.com/posts/N0fn50",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-11-25T21:05:57.418Z",
       "title": "[北京五道口][500 元/天] VAST（Tripo）招 AI 全栈研发实习生，做运营工具和 Agent",
@@ -2099,6 +2057,48 @@
       "title": "客户站点上线前一天，我发现封面图上印着别人的牌子",
       "url": "https://eleduck.com/posts/kRfrOg",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T18:38:32.099Z",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T18:38:32.100Z",
+      "title": "IoT Field Engineer - China & Region",
+      "url": "https://jobicy.com/jobs/171829-iot-field-engineer-china-region-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T18:38:32.100Z",
+      "title": "Senior Customer AI Engineer - Token Factory",
+      "url": "https://jobicy.com/jobs/171817-senior-customer-ai-engineer-token-factory-3",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T18:38:32.101Z",
+      "title": "Focused HR Solutions: A725-PeopleSoft Developer (100% Remote, EST Hours) - Job ID: 7588",
+      "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T18:38:32.102Z",
+      "title": "Red Hat: Sales Account Manager 2",
+      "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T18:38:32.103Z",
+      "title": "招聘：作品美化 Agent 工程师",
+      "url": "https://www.v2ex.com/t/1267857",
+      "source": "V2EX·招聘",
       "score": null
     }
   ]
