@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-26T04:42:13.285Z",
+  "updatedAt": "2026-12-26T12:29:06.548Z",
   "jobs": [
-    {
-      "at": "2026-11-24T14:34:11.627Z",
-      "title": "做了一个垂直行业 RAG 客服 Bot：LoRA 微调 + 检索增强 + 多层越界防护（附源码与评测）",
-      "url": "https://eleduck.com/posts/ARfdJA",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-11-24T14:34:11.629Z",
       "title": "[远程] [30K–45K] AIPower 招全栈工程师｜虚拟卡 / Online Banking / AI Agent 支付",
@@ -2098,6 +2091,13 @@
       "at": "2026-12-26T04:42:13.285Z",
       "title": "分享 10 个自己做的纯前端免登录 AI / 远程开发工具 + 免费公开 Edge API（含 n8n 密钥审计、DeepSeek 缓存账单实算、保本时薪计算）",
       "url": "https://eleduck.com/posts/YgfrXZ",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T12:29:06.548Z",
+      "title": "客户站点上线前一天，我发现封面图上印着别人的牌子",
+      "url": "https://eleduck.com/posts/kRfrOg",
       "source": "电鸭社区",
       "score": null
     }
