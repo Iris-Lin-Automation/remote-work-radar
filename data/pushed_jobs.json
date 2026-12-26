@@ -1,55 +1,6 @@
 {
-  "updatedAt": "2026-12-25T23:42:15.575Z",
+  "updatedAt": "2026-12-26T04:42:13.285Z",
   "jobs": [
-    {
-      "at": "2026-11-23T14:02:17.278Z",
-      "title": "Hipo Hipo招聘全职远程工作AI 产品全栈工程师",
-      "url": "https://yuancheng.work/7380.html",
-      "source": "远程.work·开发",
-      "score": null
-    },
-    {
-      "at": "2026-11-23T14:02:17.279Z",
-      "title": "AI公司招聘全职/兼职远程工作高级产品经理",
-      "url": "https://yuancheng.work/7405.html",
-      "source": "远程.work·产品",
-      "score": null
-    },
-    {
-      "at": "2026-11-24T02:45:03.704Z",
-      "title": "[远程] [30K–45K] AIPower 招全栈工程师｜虚拟卡 / Online Banking / AI Agent 支付",
-      "url": "https://www.v2ex.com/t/1259298",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-24T02:45:03.706Z",
-      "title": "10年资深测试架构师，精通agent评测与RAG质量保障，承接飞书自动化/AI工作流搭建，英语可作为工作语言（辅修英语，通过TEM-8）",
-      "url": "https://eleduck.com/posts/2LfW0p",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-24T14:34:11.614Z",
-      "title": "[深圳][MoeGo] 技术 / 产品 / 设计 / 财务社招内推 15 薪",
-      "url": "https://www.v2ex.com/t/1259525",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-24T14:34:11.617Z",
-      "title": "[Microsoft] AI Infra 工程师实习 - 北京 / 上海",
-      "url": "https://www.v2ex.com/t/1259432",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-24T14:34:11.626Z",
-      "title": "算法工程师（偏重 TTS 真人语音合成方向） 算法工程师（偏重生图生视频 & 人物一致性方向）",
-      "url": "https://www.v2ex.com/t/1259403",
-      "source": "V2EX·招聘",
-      "score": null
-    },
     {
       "at": "2026-11-24T14:34:11.627Z",
       "title": "做了一个垂直行业 RAG 客服 Bot：LoRA 微调 + 检索增强 + 多层越界防护（附源码与评测）",
@@ -2099,6 +2050,55 @@
       "title": "Senior Account Executive, APAC",
       "url": "https://jobicy.com/jobs/171627-senior-account-executive-apac-2",
       "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T04:42:13.280Z",
+      "title": "Creative Brand Strategist",
+      "url": "https://jobicy.com/jobs/171673-creative-brand-strategist",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T04:42:13.281Z",
+      "title": "Talent Acquisition Executive",
+      "url": "https://jobicy.com/jobs/171672-talent-acquisition-executive",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T04:42:13.281Z",
+      "title": "Talent Acquisition Specialist",
+      "url": "https://jobicy.com/jobs/171671-talent-acquisition-specialist",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T04:42:13.282Z",
+      "title": "Senior Regional Marketing Manager",
+      "url": "https://jobicy.com/jobs/171642-senior-regional-marketing-manager",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T04:42:13.284Z",
+      "title": "Performance Marketer (Remote - Worldwide)",
+      "url": "https://jobicy.com/jobs/171638-performance-marketer-remote-worldwide-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T04:42:13.284Z",
+      "title": "Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor",
+      "url": "https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-26T04:42:13.285Z",
+      "title": "分享 10 个自己做的纯前端免登录 AI / 远程开发工具 + 免费公开 Edge API（含 n8n 密钥审计、DeepSeek 缓存账单实算、保本时薪计算）",
+      "url": "https://eleduck.com/posts/YgfrXZ",
+      "source": "电鸭社区",
       "score": null
     }
   ]
