@@ -1,83 +1,6 @@
 {
-  "updatedAt": "2026-12-27T04:28:10.639Z",
+  "updatedAt": "2026-12-27T12:42:32.470Z",
   "jobs": [
-    {
-      "at": "2026-11-26T03:57:24.426Z",
-      "title": "Natera: Principal Software Engineer in Test",
-      "url": "https://weworkremotely.com/remote-jobs/natera-principal-software-engineer-in-test",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-11-26T03:57:24.427Z",
-      "title": "Staff Software Engineer, AI Agents",
-      "url": "https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de",
-      "source": "Ashby·Notion",
-      "score": null
-    },
-    {
-      "at": "2026-11-26T13:40:39.188Z",
-      "title": "[北京] VAST (Tripo AI) 招 AI 全栈研发实习生 | 500 元/天 + Claude/Codex Token 自由 | 附全岗位内推",
-      "url": "https://www.v2ex.com/t/1260112",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-26T13:40:39.189Z",
-      "title": "西安、宝鸡找一个 FDE，要求 Java 技术栈",
-      "url": "https://www.v2ex.com/t/1260004",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-26T13:40:39.190Z",
-      "title": "【用户举报，涉海外灰产，公开警示⚠️】【长期远程】海外数据录入全职/兼职均可,有it 基础,长期稳定工作,平均 4k-12k/月",
-      "url": "https://eleduck.com/posts/98f9Xg",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-26T22:49:19.477Z",
-      "title": "居家兼职｜Shopify 落地页英文文案｜300元/页",
-      "url": "https://eleduck.com/posts/R3fv7r",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-27T06:51:50.892Z",
-      "title": "Canonical招聘全职远程工作营收运营经理",
-      "url": "https://yuancheng.work/7466.html",
-      "source": "远程.work·运营",
-      "score": null
-    },
-    {
-      "at": "2026-11-27T17:51:40.312Z",
-      "title": "新媒体运营",
-      "url": "https://www.v2ex.com/t/1260463",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-27T17:51:40.314Z",
-      "title": "NVIDIA 招聘｜AI Networking 软件工程师",
-      "url": "https://www.v2ex.com/t/1260368",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-27T17:51:40.315Z",
-      "title": "零依赖单文件前端交付实践：泛微e10门户组件隔离、Shopify汽配CRO页与离线链上解析工具",
-      "url": "https://eleduck.com/posts/GzfRAr",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-27T17:51:40.316Z",
-      "title": "早期 AI 团队 Novo AI 招 Applied AI Engineer",
-      "url": "https://eleduck.com/posts/dDfpXr",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-11-27T17:51:40.318Z",
       "title": "用扣子搭建清洗去重飞书表格的工作流的失败经历",
@@ -2098,6 +2021,83 @@
       "at": "2026-12-27T04:28:10.639Z",
       "title": "寻找AI原生全栈开发者",
       "url": "https://eleduck.com/posts/qzfRzX",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.462Z",
+      "title": "Senior Solutions Architect (Singapore)",
+      "url": "https://jobicy.com/jobs/172123-senior-solutions-architect-singapore-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.463Z",
+      "title": "Senior Solutions Architect",
+      "url": "https://jobicy.com/jobs/172122-senior-solutions-architect-6",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.464Z",
+      "title": "Field CTO",
+      "url": "https://jobicy.com/jobs/172116-field-cto-3",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.465Z",
+      "title": "Territory Manager (Mount Gambier)",
+      "url": "https://jobicy.com/jobs/172072-territory-manager-mount-gambier-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.465Z",
+      "title": "Manager, Client Analytics Partnerships",
+      "url": "https://jobicy.com/jobs/172069-manager-client-analytics-partnerships-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.466Z",
+      "title": "Business Development Executive (Shepparton)",
+      "url": "https://jobicy.com/jobs/172070-business-development-executive-shepparton-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.467Z",
+      "title": "Senior Clinical Project Manager",
+      "url": "https://jobicy.com/jobs/172068-senior-clinical-project-manager-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.467Z",
+      "title": "GTM Systems Architect - APAC",
+      "url": "https://jobicy.com/jobs/172059-gtm-systems-architect-apac",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.468Z",
+      "title": "VXForward: Salesforce Developer - Remote",
+      "url": "https://weworkremotely.com/remote-jobs/vxforward-salesforce-developer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.469Z",
+      "title": "求职｜KIT 电气硕士，接 Python 数据分析 / Excel 建模 / 德英中技术翻译（远程兼职）",
+      "url": "https://eleduck.com/posts/jAf8mo",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T12:42:32.470Z",
+      "title": "增长负责人",
+      "url": "https://eleduck.com/posts/BafvWm",
       "source": "电鸭社区",
       "score": null
     }
