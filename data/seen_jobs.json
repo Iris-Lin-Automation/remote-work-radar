@@ -1,12 +1,6 @@
 {
-  "updatedAt": "2026-12-27T18:42:55.625Z",
+  "updatedAt": "2026-12-27T23:30:11.648Z",
   "keys": [
-    "eleduck|https://eleduck.com/posts/laf5ab",
-    "eleduck|https://eleduck.com/posts/EQfzj0",
-    "eleduck|https://eleduck.com/posts/L5f0BO",
-    "eleduck|https://eleduck.com/posts/XNfOnm",
-    "eleduck|https://eleduck.com/posts/gYfYxV",
-    "yw_dev|https://yuancheng.work/7582.html",
     "yw_mkt|https://yuancheng.work/7584.html",
     "yw_mkt|https://yuancheng.work/7583.html",
     "wwr_fullstack|https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -2000,7 +1994,13 @@
     "jobicy|https://jobicy.com/jobs/172140-people-operations-coordinator-2",
     "jobicy|https://jobicy.com/jobs/172139-people-operations-associate-regional",
     "jobicy|https://jobicy.com/jobs/172138-people-operations-specialist-regional",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/clickhouse-senior-cloud-platform-engineer-control-plane?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/clickhouse-senior-cloud-platform-engineer-control-plane?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "opentrain|https://www.opentrain.ai/jobs/nuclear-professional-ai-response-evaluator--cmy5yc8mq000l02lmr2ekhomi/",
+    "opentrain|https://www.opentrain.ai/jobs/healthcare-and-nursing-ai-prompt-and-response-reviewer--cmy5yc7vc000902lm8hxlrp1g/",
+    "opentrain|https://www.opentrain.ai/jobs/government-quantitative-ai-response-evaluator--cmy5yc7ql000702lmp3wx3cu9/",
+    "opentrain|https://www.opentrain.ai/jobs/technical-support-llm-evaluation-expert--cmy5yc7lo000502lmvjxnax9z/",
+    "opentrain|https://www.opentrain.ai/jobs/generalist-llm-evaluator--cmy5yc789000102lmz9oeqqgf/",
+    "opentrain|https://www.opentrain.ai/jobs/khmer-language-ai-trainer--cmy5ov6d5000008jjrz47kn45/"
   ],
   "lastDigestDate": "2026-12-28"
 }
