@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-27T12:42:32.470Z",
+  "updatedAt": "2026-12-27T18:42:55.105Z",
   "jobs": [
-    {
-      "at": "2026-11-27T17:51:40.318Z",
-      "title": "用扣子搭建清洗去重飞书表格的工作流的失败经历",
-      "url": "https://eleduck.com/posts/pqfAKy",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-28T09:49:11.746Z",
-      "title": "具身模型算法研究员-世界模型，地点北京",
-      "url": "https://www.v2ex.com/t/1260582",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-11-28T17:57:06.106Z",
-      "title": "10 年 Java 后端 / 架构狮，寻找远程兼职或短期项目（Spring Boot / Redis / AI 智能体）",
-      "url": "https://eleduck.com/posts/oQfRra",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-29T05:44:40.370Z",
-      "title": "这份工作我该不该投？一个程序员找兼职和全职的几段真实经历",
-      "url": "https://eleduck.com/posts/OGf10l",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-11-29T05:44:40.372Z",
-      "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
-      "url": "https://eleduck.com/posts/QZfLYV",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-11-29T15:06:33.245Z",
       "title": "AIPower, Inc.招聘全职远程工作全栈工程师",
@@ -2098,6 +2063,41 @@
       "at": "2026-12-27T12:42:32.470Z",
       "title": "增长负责人",
       "url": "https://eleduck.com/posts/BafvWm",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T18:42:55.101Z",
+      "title": "Account Manager (Northland)",
+      "url": "https://jobicy.com/jobs/172173-account-manager-northland-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T18:42:55.102Z",
+      "title": "Field Operations Team Lead",
+      "url": "https://jobicy.com/jobs/172171-field-operations-team-lead-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T18:42:55.103Z",
+      "title": "Senior Automation & Process Specialist (pooling)",
+      "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T18:42:55.104Z",
+      "title": "ClickHouse: Senior Cloud Platform Engineer - Control Plane",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-cloud-platform-engineer-control-plane?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-27T18:42:55.105Z",
+      "title": "学生党亲测：几个不用绑卡的免费资源（云服务器/AI额度/正版软件）",
+      "url": "https://eleduck.com/posts/yGfZ3W",
       "source": "电鸭社区",
       "score": null
     }
