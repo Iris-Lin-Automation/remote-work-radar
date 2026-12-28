@@ -124,7 +124,7 @@ npm run generate-view
 - `output/` 中的生成结果（如果不需要公开）
 - 任何真实账号、token、个人配置文件
 
-如果项目对外公开，推荐保留一个模板化的内容，并将敏感信息放到 `.env` 本地，不提交到 GitHub。
+
 
 ## Git 提交建议
 ```bash
