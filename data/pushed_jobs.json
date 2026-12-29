@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-29T09:07:52.785Z",
+  "updatedAt": "2026-12-29T17:44:03.132Z",
   "jobs": [
-    {
-      "at": "2026-12-06T12:54:25.540Z",
-      "title": "企业级 AI Agent 落地，真正难的不是模型，是这 5 件事",
-      "url": "https://eleduck.com/posts/qzf1aa",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-06T12:54:25.542Z",
-      "title": "LLM 算报价单，差一分钱就得重来",
-      "url": "https://eleduck.com/posts/z1fBJn",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-06T21:37:59.938Z",
-      "title": "寻找AI共同协作开发海外项目的工程师",
-      "url": "https://eleduck.com/posts/ZXfBZO",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-06T21:37:59.940Z",
-      "title": "从零做了一款长记忆 AI 应用，我是怎么解决大模型失忆、记忆污染和上下文管理问题的",
-      "url": "https://eleduck.com/posts/5Bf1bL",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-06T21:37:59.941Z",
-      "title": "12 年前端，接远程项目：小程序商城 / 交易系统 / 数据看板，可独立闭环交付",
-      "url": "https://eleduck.com/posts/74f8QA",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-12-07T03:00:01.796Z",
       "title": "技术与 AI 岗位招聘｜研发、算法、运维安全、数据及 AI 视频方向",
@@ -2098,6 +2063,41 @@
       "at": "2026-12-29T09:07:52.785Z",
       "title": "Xpertek招聘全职/兼职远程工作商务负责人",
       "url": "https://yuancheng.work/7863.html",
+      "source": "远程.work·销售",
+      "score": null
+    },
+    {
+      "at": "2026-12-29T17:44:03.127Z",
+      "title": "[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧",
+      "url": "https://www.v2ex.com/t/1268620",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-29T17:44:03.128Z",
+      "title": "产品数据分析师 远程",
+      "url": "https://www.v2ex.com/t/1268557",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-29T17:44:03.130Z",
+      "title": "不做套壳 demo：我把评论分析、竞品研究这些重复活，做成能验收的 AI 工作流",
+      "url": "https://eleduck.com/posts/4lfnx2",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-29T17:44:03.131Z",
+      "title": "模幻数科招聘全职远程工作AI 网关运维工程师",
+      "url": "https://yuancheng.work/7873.html",
+      "source": "远程.work·运营",
+      "score": null
+    },
+    {
+      "at": "2026-12-29T17:44:03.132Z",
+      "title": "AlphaSense招聘全职/兼职远程工作解决方案工程师",
+      "url": "https://yuancheng.work/7886.html",
       "source": "远程.work·销售",
       "score": null
     }
