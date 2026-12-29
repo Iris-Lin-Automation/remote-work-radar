@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-28T15:39:03.152Z",
+  "updatedAt": "2026-12-29T00:27:30.103Z",
   "jobs": [
-    {
-      "at": "2026-12-02T10:10:37.207Z",
-      "title": "航旅纵横 27 届秋招内推~",
-      "url": "https://www.v2ex.com/t/1261519",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-12-02T10:10:37.208Z",
-      "title": "在线兼职啊",
-      "url": "https://eleduck.com/posts/N0fnY5",
-      "source": "电鸭社区",
-      "score": null
-    },
     {
       "at": "2026-12-02T10:10:37.209Z",
       "title": "Remote Part-Time Full-Stack Engineer — AI Web Development",
@@ -2099,6 +2085,20 @@
       "title": "Automation Consulting AU招聘项目远程工作Marketing Executive",
       "url": "https://yuancheng.work/7781.html",
       "source": "远程.work·市场",
+      "score": null
+    },
+    {
+      "at": "2026-12-29T00:27:30.103Z",
+      "title": "12 年 DevOps/运维平台经验，接 K8s 部署、监控告警、AI 私有部署短单",
+      "url": "https://eleduck.com/posts/v5fXRK",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-29T00:27:30.103Z",
+      "title": "远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发",
+      "url": "https://eleduck.com/posts/ZXf858",
+      "source": "电鸭社区",
       "score": null
     }
   ]
