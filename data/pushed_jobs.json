@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-30T13:42:35.946Z",
+  "updatedAt": "2026-12-30T20:33:28.794Z",
   "jobs": [
-    {
-      "at": "2026-12-10T07:22:06.535Z",
-      "title": "LLM Applied Data Scientist (RAG/ NLP)",
-      "url": "https://jobicy.com/jobs/160069-llm-applied-data-scientist-rag-nlp",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.535Z",
-      "title": "Product Lead Counsel",
-      "url": "https://jobicy.com/jobs/159918-product-lead-counsel",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
     {
       "at": "2026-12-10T07:22:06.537Z",
       "title": "Regional Sales Manager (Southern NSW)",
@@ -2098,6 +2084,20 @@
       "at": "2026-12-30T13:42:35.946Z",
       "title": "Dify/n8n 做 AI 自动化报表时，如何控制数据准确性和接口失败重试？",
       "url": "https://eleduck.com/posts/4lfnB5",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T20:33:28.793Z",
+      "title": "生成式引擎优化运营服务商",
+      "url": "https://eleduck.com/posts/z1fLkw",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T20:33:28.794Z",
+      "title": "Python自动化开发接远程兼职：数据接口/报表自动化/桌面RPA",
+      "url": "https://eleduck.com/posts/R3f52a",
       "source": "电鸭社区",
       "score": null
     }
