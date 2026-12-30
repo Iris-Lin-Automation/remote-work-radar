@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-29T23:07:26.069Z",
+  "updatedAt": "2026-12-30T05:01:58.252Z",
   "jobs": [
-    {
-      "at": "2026-12-08T17:42:50.662Z",
-      "title": "【全职远程】20 - 35K / 高级 AI Agent 工程师（Senior AI Agent Engineer）",
-      "url": "https://eleduck.com/posts/z1fBbG",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-08T17:42:50.663Z",
-      "title": "justinX招聘全职远程工作资深安全工程师",
-      "url": "https://yuancheng.work/7625.html",
-      "source": "远程.work·开发",
-      "score": null
-    },
-    {
-      "at": "2026-12-08T17:42:50.664Z",
-      "title": "头部数字资产与金融科技平台招聘全职远程工作AI Agent 高级技术专家",
-      "url": "https://yuancheng.work/7606.html",
-      "source": "远程.work·开发",
-      "score": null
-    },
-    {
-      "at": "2026-12-08T17:42:50.665Z",
-      "title": "beyondsoft招聘全职/兼职远程工作区块链开发工程师",
-      "url": "https://yuancheng.work/7597.html",
-      "source": "远程.work·开发",
-      "score": null
-    },
     {
       "at": "2026-12-08T17:42:50.667Z",
       "title": "数字资产交易平台招聘全职远程工作安全工程师",
@@ -2099,6 +2071,34 @@
       "title": "电鸭招聘项目远程工作助听产品销售合伙人",
       "url": "https://yuancheng.work/7906.html",
       "source": "远程.work·销售",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T05:01:58.247Z",
+      "title": "远程协作开发，任务拆得越细越好吗？",
+      "url": "https://eleduck.com/posts/0XfyZq",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T05:01:58.249Z",
+      "title": "财务RPA交付时，验收标准应该怎么写才不扯皮？",
+      "url": "https://eleduck.com/posts/wwfOkn",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T05:01:58.250Z",
+      "title": "我用 Go + SQLite 写了个轻量自托管 PaaS「Berth」：2核4G跑出4000+ QPS，原生支持 MCP 和 gVisor 沙箱",
+      "url": "https://eleduck.com/posts/5BfxwB",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T05:01:58.252Z",
+      "title": "电力行业大模型落地 7 个项目，聊聊这两年的真实体会（2024–2026）",
+      "url": "https://eleduck.com/posts/qzfR2O",
+      "source": "电鸭社区",
       "score": null
     }
   ]
