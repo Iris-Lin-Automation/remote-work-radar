@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-12-30T05:01:58.252Z",
+  "updatedAt": "2026-12-30T13:42:35.946Z",
   "jobs": [
-    {
-      "at": "2026-12-08T17:42:50.667Z",
-      "title": "数字资产交易平台招聘全职远程工作安全工程师",
-      "url": "https://yuancheng.work/7627.html",
-      "source": "远程.work·运营",
-      "score": null
-    },
-    {
-      "at": "2026-12-08T17:42:50.668Z",
-      "title": "头部数字资产与金融科技平台招聘全职远程工作风控策略与数据分析专家",
-      "url": "https://yuancheng.work/7604.html",
-      "source": "远程.work·运营",
-      "score": null
-    },
-    {
-      "at": "2026-12-08T17:42:50.669Z",
-      "title": "a842519519招聘全职/兼职远程工作SEO 优化师",
-      "url": "https://yuancheng.work/7624.html",
-      "source": "远程.work·市场",
-      "score": null
-    },
-    {
-      "at": "2026-12-09T03:16:31.386Z",
-      "title": "[招聘｜base 上海] Agent 全栈工程师 & AI 产品经理",
-      "url": "https://www.v2ex.com/t/1263226",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-12-09T03:16:31.388Z",
-      "title": "国外b2b平台开发",
-      "url": "https://eleduck.com/posts/5Bf1yJ",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-09T17:39:18.478Z",
-      "title": "远程（年前技术岗位不多了） 资深大数据开发工程师/AI 研发工程师/高级 GO 开发工程师/Go 全栈后端工程师/Go 后端开发工程师/AI 全栈开发工程师/后端工程师（高级/资深 Golang 开发工程师-视频播放方向）/高级后端架构师",
-      "url": "https://www.v2ex.com/t/1263459",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-12-09T17:39:18.485Z",
-      "title": "远程高级 GO 开发工程师",
-      "url": "https://www.v2ex.com/t/1263373",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-12-09T17:39:18.495Z",
-      "title": "QuantScript招聘兼职远程工作创始人助理",
-      "url": "https://yuancheng.work/7701.html",
-      "source": "远程.work·其他",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.532Z",
-      "title": "Singapore Shipping Manager",
-      "url": "https://jobicy.com/jobs/160708-singapore-shipping-manager",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.533Z",
-      "title": "Director, Regional Sales",
-      "url": "https://jobicy.com/jobs/160706-director-regional-sales",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
     {
       "at": "2026-12-10T07:22:06.535Z",
       "title": "LLM Applied Data Scientist (RAG/ NLP)",
@@ -2098,6 +2028,76 @@
       "at": "2026-12-30T05:01:58.252Z",
       "title": "电力行业大模型落地 7 个项目，聊聊这两年的真实体会（2024–2026）",
       "url": "https://eleduck.com/posts/qzfR2O",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.936Z",
+      "title": "Senior Manager, Customer Success",
+      "url": "https://jobicy.com/jobs/173446-senior-manager-customer-success",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.938Z",
+      "title": "Territory Manager (Traralgon)",
+      "url": "https://jobicy.com/jobs/173411-territory-manager-traralgon-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.939Z",
+      "title": "Territory Manager (Northland)",
+      "url": "https://jobicy.com/jobs/173410-territory-manager-northland-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.940Z",
+      "title": "Enterprise Performance Manager (Southland / Otago)",
+      "url": "https://jobicy.com/jobs/173408-enterprise-performance-manager-southland-otago",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.941Z",
+      "title": "Programmatic Sales Manager, SEA",
+      "url": "https://jobicy.com/jobs/173366-programmatic-sales-manager-sea-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.942Z",
+      "title": "Proxify AB: Senior Backend Developer (Python)",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WWR·后端",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.943Z",
+      "title": "Keeper Security: Community Manager",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.944Z",
+      "title": "Zscaler: Transformation Architect - Northern Europe",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-transformation-architect-northern-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.945Z",
+      "title": "高级算法工程师，产品数据分析师",
+      "url": "https://www.v2ex.com/t/1268805",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-30T13:42:35.946Z",
+      "title": "Dify/n8n 做 AI 自动化报表时，如何控制数据准确性和接口失败重试？",
+      "url": "https://eleduck.com/posts/4lfnB5",
       "source": "电鸭社区",
       "score": null
     }
