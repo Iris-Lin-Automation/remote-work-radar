@@ -1,55 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:56:46.947Z",
+  "updatedAt": "2026-12-31T19:38:06.467Z",
   "jobs": [
-    {
-      "at": "2026-12-10T07:22:06.543Z",
-      "title": "Tailscale: Security Software Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.544Z",
-      "title": "Affirm: Manager, Software Engineering (Marketing and Privacy Engineering)",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketing-and-privacy-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WWR·后端",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.545Z",
-      "title": "Veriforce: Senior Data Scientist",
-      "url": "https://weworkremotely.com/remote-jobs/veriforce-senior-data-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.546Z",
-      "title": "Affirm: Manager, Software Engineering (Marketplace Performance)",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketplace-performance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.547Z",
-      "title": "Keeper Security: Senior Sales Engineer, Identity Security",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-identity-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.547Z",
-      "title": "Grafana Labs: AI Staff Application Security Engineer | Ireland | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.548Z",
-      "title": "Grafana Labs: AI Staff Application Security Engineer | Germany | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WWR·DevOps",
-      "score": null
-    },
     {
       "at": "2026-12-10T07:22:06.549Z",
       "title": "Pinterest: Staff Security Software Engineer, Detection & Response",
@@ -2098,6 +2049,55 @@
       "at": "2026-12-31T11:56:46.947Z",
       "title": "[上海] OPC 超级个体大赛（1.10 截止）找队友：Agent 开发，方向开放一起商量",
       "url": "https://eleduck.com/posts/N0fqA8",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T19:38:06.463Z",
+      "title": "Construction Schedule Analyst",
+      "url": "https://jobicy.com/jobs/173798-construction-schedule-analyst",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T19:38:06.464Z",
+      "title": "TRM Labs: Senior Software Engineer, Data Governance (US)",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T19:38:06.465Z",
+      "title": "NVIDIA: Senior Performance Engineer - DGX Cloud",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T19:38:06.465Z",
+      "title": "NVIDIA: Senior DevOps Engineer - Robotics Simulation",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T19:38:06.466Z",
+      "title": "NVIDIA: Senior Infrastructure Engineer, Kubernetes Platform – EDA",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WWR·DevOps",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T19:38:06.467Z",
+      "title": "[求职] 4 年金融 IT 全栈（ Java +Vue/React），西安/可远程，期望 15-16k",
+      "url": "https://www.v2ex.com/t/1269163",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T19:38:06.467Z",
+      "title": "高级UI/UX设计师",
+      "url": "https://eleduck.com/posts/yGfZnd",
       "source": "电鸭社区",
       "score": null
     }
