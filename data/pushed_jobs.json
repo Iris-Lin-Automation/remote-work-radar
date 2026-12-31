@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-31T02:10:12.930Z",
+  "updatedAt": "2026-12-31T11:56:46.947Z",
   "jobs": [
-    {
-      "at": "2026-12-10T07:22:06.539Z",
-      "title": "ClickHouse: Director, APJ Field Operations",
-      "url": "https://weworkremotely.com/remote-jobs/clickhouse-director-apj-field-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.540Z",
-      "title": "Tilt: Senior Backend Engineer, Blipay",
-      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-backend-engineer-blipay?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.540Z",
-      "title": "Mercury: Staff Strategic Operations Program Manager - GTM",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-staff-strategic-operations-program-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.541Z",
-      "title": "Mercury: Software Engineer - Product",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.542Z",
-      "title": "Stripe: People Project Manager - Change Management and Enablement",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-people-project-manager-change-management-and-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.543Z",
-      "title": "Tailscale: Security Software Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
     {
       "at": "2026-12-10T07:22:06.543Z",
       "title": "Tailscale: Security Software Engineer",
@@ -2098,6 +2056,48 @@
       "at": "2026-12-31T02:10:12.930Z",
       "title": "n8n+AI做每日巡检时，怎样避免重复投递和误报已完成？分享我的幂等清单",
       "url": "https://eleduck.com/posts/GzfqjQ",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T11:56:46.937Z",
+      "title": "[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )",
+      "url": "https://www.v2ex.com/t/1269054",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T11:56:46.938Z",
+      "title": "全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）",
+      "url": "https://www.v2ex.com/t/1269031",
+      "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T11:56:46.939Z",
+      "title": "AI 辅助开发小团队报到：脚本/RPA/数据采集/Agent 都能聊",
+      "url": "https://eleduck.com/posts/DjfYlZ",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T11:56:46.940Z",
+      "title": "跨年夜，且与AI共赴新岁｜今年你用 AI 把哪个想法做成了作品？",
+      "url": "https://eleduck.com/posts/BafvVk",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T11:56:46.941Z",
+      "title": "独立全栈/Python自动化接远程兼职与小定制：AI Agent小程序/办公RPA脚本/部署救火",
+      "url": "https://eleduck.com/posts/XNf1yl",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T11:56:46.947Z",
+      "title": "[上海] OPC 超级个体大赛（1.10 截止）找队友：Agent 开发，方向开放一起商量",
+      "url": "https://eleduck.com/posts/N0fqA8",
       "source": "电鸭社区",
       "score": null
     }
