@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-30T20:33:28.794Z",
+  "updatedAt": "2026-12-31T02:10:12.930Z",
   "jobs": [
-    {
-      "at": "2026-12-10T07:22:06.537Z",
-      "title": "Regional Sales Manager (Southern NSW)",
-      "url": "https://jobicy.com/jobs/154941-regional-sales-manager-southern-nsw",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.537Z",
-      "title": "Customer Success - Australia Clients",
-      "url": "https://jobicy.com/jobs/151135-customer-success-australia-clients",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.538Z",
-      "title": "Senior Customer Technical Program Manager - Data Center",
-      "url": "https://jobicy.com/jobs/150288-senior-customer-technical-program-manager-data-center",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
     {
       "at": "2026-12-10T07:22:06.539Z",
       "title": "ClickHouse: Director, APJ Field Operations",
@@ -2098,6 +2077,27 @@
       "at": "2026-12-30T20:33:28.794Z",
       "title": "Python自动化开发接远程兼职：数据接口/报表自动化/桌面RPA",
       "url": "https://eleduck.com/posts/R3f52a",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T02:10:12.928Z",
+      "title": "Cloud Field Engineer",
+      "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T02:10:12.929Z",
+      "title": "Outmarket AI: Marketing Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2026-12-31T02:10:12.930Z",
+      "title": "n8n+AI做每日巡检时，怎样避免重复投递和误报已完成？分享我的幂等清单",
+      "url": "https://eleduck.com/posts/GzfqjQ",
       "source": "电鸭社区",
       "score": null
     }

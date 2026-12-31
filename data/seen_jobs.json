@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-30T20:33:29.317Z",
+  "updatedAt": "2026-12-31T02:10:13.091Z",
   "keys": [
-    "wwr_devops|https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-senior-director-enterprise-account-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_product|https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "wwr_product|https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "wwr_product|https://weworkremotely.com/remote-jobs/twilio-principal-product-manager-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/zscaler-principal-sales-engineer-france?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-wallets-and-defi?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-prime-onchain?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
@@ -2000,7 +1993,14 @@
     "wwr_devops|https://weworkremotely.com/remote-jobs/fluent-llc-senior-data-engineer-databricks?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "wwr_devops|https://weworkremotely.com/remote-jobs/crowdstrike-manager-forward-deployed-engineering-enterprise-remote-col?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/thomson-reuters-senior-product-manager-crm-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "wwr_product|https://weworkremotely.com/remote-jobs/mind-computing-scrum-master-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+    "wwr_product|https://weworkremotely.com/remote-jobs/mind-computing-scrum-master-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "v2ex_jobs|https://www.v2ex.com/t/1268947",
+    "eleduck|https://eleduck.com/posts/GzfqjQ",
+    "eleduck|https://eleduck.com/posts/0XfyXn",
+    "eleduck|https://eleduck.com/posts/wwfOo7",
+    "eleduck|https://eleduck.com/posts/pqfy38",
+    "jobicy|https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   ],
   "lastDigestDate": "2026-12-31"
 }
