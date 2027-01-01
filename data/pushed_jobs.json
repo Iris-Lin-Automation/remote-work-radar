@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-31T19:38:06.467Z",
+  "updatedAt": "2027-01-01T01:12:18.441Z",
   "jobs": [
-    {
-      "at": "2026-12-10T07:22:06.549Z",
-      "title": "Pinterest: Staff Security Software Engineer, Detection & Response",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WWR·DevOps",
-      "score": null
-    },
-    {
-      "at": "2026-12-10T07:22:06.550Z",
-      "title": "Dropbox: Senior Product Manager, Web Experience",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WWR·产品",
-      "score": null
-    },
     {
       "at": "2026-12-10T07:22:06.551Z",
       "title": "Dropbox: Senior Product Manager, Web Experience",
@@ -2099,6 +2085,20 @@
       "title": "高级UI/UX设计师",
       "url": "https://eleduck.com/posts/yGfZnd",
       "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T01:12:18.440Z",
+      "title": "Technical Support Specialist II (12 month FTC)",
+      "url": "https://jobicy.com/jobs/174015-technical-support-specialist-ii-12-month-ftc",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T01:12:18.441Z",
+      "title": "Associate Forward Deployed Engineer",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002",
+      "source": "Greenhouse·Databricks",
       "score": null
     }
   ]
