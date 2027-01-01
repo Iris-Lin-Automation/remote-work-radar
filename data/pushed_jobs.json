@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:20:03.944Z",
+  "updatedAt": "2027-01-01T17:56:36.206Z",
   "jobs": [
-    {
-      "at": "2026-12-12T09:11:05.119Z",
-      "title": "招个前端 remote 有流式对话经验的",
-      "url": "https://www.v2ex.com/t/1264113",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-12-12T09:11:05.121Z",
-      "title": "💻 技术岗位专场 ｜ 33 个在招，全远程办公",
-      "url": "https://www.v2ex.com/t/1264048",
-      "source": "V2EX·招聘",
-      "score": null
-    },
-    {
-      "at": "2026-12-12T09:11:05.122Z",
-      "title": "【远程/接受小白】电商销售伙伴｜0经验带教｜带你入局出海赛道",
-      "url": "https://eleduck.com/posts/kRfZ7x",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-12T09:11:05.123Z",
-      "title": "在深圳做大模型算法，想创业",
-      "url": "https://eleduck.com/posts/njfDl8",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-12T09:11:05.124Z",
-      "title": "AI / data engineer - 初创团队MCP数据产品 - 远程或混合办公（可签订香港合同）",
-      "url": "https://eleduck.com/posts/XNfOvp",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-14T06:05:37.064Z",
-      "title": "[内推]20261214 渣打银行 广州 & 天津 | 63 个在招岗位",
-      "url": "https://www.v2ex.com/t/1264449",
-      "source": "V2EX·招聘",
-      "score": null
-    },
     {
       "at": "2026-12-14T06:05:37.065Z",
       "title": "专业换朋友",
@@ -2099,6 +2057,48 @@
       "title": "本地生活短视频工具小团队招聘兼职远程工作本地生活/实体门店业务运营合伙人",
       "url": "https://yuancheng.work/7948.html",
       "source": "远程.work·运营",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T17:56:36.200Z",
+      "title": "Account Manager, Japan",
+      "url": "https://jobicy.com/jobs/174186-account-manager-japan-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T17:56:36.202Z",
+      "title": "Supply Chain Manager",
+      "url": "https://jobicy.com/jobs/174183-supply-chain-manager",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T17:56:36.203Z",
+      "title": "Principal Solutions Architect, Japan",
+      "url": "https://jobicy.com/jobs/174182-principal-solutions-architect-japan",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T17:56:36.204Z",
+      "title": "Executive Assistant",
+      "url": "https://jobicy.com/jobs/174180-executive-assistant",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T17:56:36.205Z",
+      "title": "Everforth, Cybercoders: Sr Data Engineer - Healthcare, HIPPA, Databricks, Apache Spark",
+      "url": "https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WWR·全栈",
+      "score": null
+    },
+    {
+      "at": "2027-01-01T17:56:36.206Z",
+      "title": "Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)",
+      "url": "https://www.v2ex.com/t/1269343",
+      "source": "V2EX·招聘",
       "score": null
     }
   ]
