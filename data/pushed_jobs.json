@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2027-01-02T13:03:23.579Z",
+  "updatedAt": "2027-01-02T19:13:56.439Z",
   "jobs": [
-    {
-      "at": "2026-12-16T01:56:18.092Z",
-      "title": "NVIDIA: Senior Software Architect - Data Center Systems",
-      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-architect-data-center-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
     {
       "at": "2026-12-16T01:56:18.188Z",
       "title": "VetsEZ: DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)",
@@ -2098,6 +2091,13 @@
       "at": "2027-01-02T13:03:23.579Z",
       "title": "【全职坐班】广州 · 北京 · 长沙 · 杭州 · 上海/35K-70K/三一集团人工智能研究院诚招 Agent开发 / AI FDE / Agent评测工程师",
       "url": "https://eleduck.com/posts/98f3A1",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T19:13:56.439Z",
+      "title": "接 AI 自动化小单：Telegram 价格提醒机器人 / RAG 知识库客服 / 数据抓取与报表脚本，定金开工、交付源码",
+      "url": "https://eleduck.com/posts/mbf0QD",
       "source": "电鸭社区",
       "score": null
     }
