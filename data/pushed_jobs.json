@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2027-01-02T04:56:29.240Z",
+  "updatedAt": "2027-01-02T13:03:23.579Z",
   "jobs": [
-    {
-      "at": "2026-12-16T01:56:18.081Z",
-      "title": "Accounting Specialist - Philippines",
-      "url": "https://jobicy.com/jobs/169208-accounting-specialist-philippines",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.082Z",
-      "title": "SecOps Engineer (New Zealand/Australia/Japan)",
-      "url": "https://jobicy.com/jobs/169120-secops-engineer-new-zealand-australia-japan",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.084Z",
-      "title": "Sales Assist Representative",
-      "url": "https://jobicy.com/jobs/153087-sales-assist-representative",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.085Z",
-      "title": "The Copper River Family of Companies: RICE Object Developer/Oracle Database Administrator (System Programmer)",
-      "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.086Z",
-      "title": "SGS: Global Digital Learning Experience Designer",
-      "url": "https://weworkremotely.com/remote-jobs/sgs-global-digital-learning-experience-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.087Z",
-      "title": "Adobe: Renewal Sales Specialist",
-      "url": "https://weworkremotely.com/remote-jobs/adobe-renewal-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.088Z",
-      "title": "Thomson Reuters: AI Implementation Manager",
-      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.089Z",
-      "title": "CDW: Sales Analytics Lead",
-      "url": "https://weworkremotely.com/remote-jobs/cdw-sales-analytics-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.090Z",
-      "title": "Fiserv: Head of Ignite Payments",
-      "url": "https://weworkremotely.com/remote-jobs/fiserv-head-of-ignite-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.091Z",
-      "title": "NVIDIA: Senior System Software Engineer - Scientific Computing PaaS",
-      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer-scientific-computing-paas?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WWR·全栈",
-      "score": null
-    },
     {
       "at": "2026-12-16T01:56:18.092Z",
       "title": "NVIDIA: Senior Software Architect - Data Center Systems",
@@ -2098,6 +2028,76 @@
       "at": "2027-01-02T04:56:29.240Z",
       "title": "写了10年Java后端平时也做数据分析，想用下班时间接点私活，一般怎么起步？",
       "url": "https://eleduck.com/posts/EQfZpn",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.572Z",
+      "title": "Sales Recruiter",
+      "url": "https://jobicy.com/jobs/174521-sales-recruiter",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.573Z",
+      "title": "Senior API Partnerships Executive (L3)",
+      "url": "https://jobicy.com/jobs/174520-senior-api-partnerships-executive-l3-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.574Z",
+      "title": "Senior Marketing Strategist",
+      "url": "https://jobicy.com/jobs/174518-senior-marketing-strategist-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.575Z",
+      "title": "Senior HubSpot Implementation Specialist",
+      "url": "https://jobicy.com/jobs/174516-senior-hubspot-implementation-specialist-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.575Z",
+      "title": "Senior Pre-Sales Solutions Engineer (Singapore)",
+      "url": "https://jobicy.com/jobs/174497-senior-pre-sales-solutions-engineer-singapore",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.576Z",
+      "title": "Channel Account Manager, APAC",
+      "url": "https://jobicy.com/jobs/174495-channel-account-manager-apac",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.577Z",
+      "title": "Channel Sales Manager - SEA",
+      "url": "https://jobicy.com/jobs/174481-channel-sales-manager-sea",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.578Z",
+      "title": "VIP & Institutional Sales",
+      "url": "https://jobicy.com/jobs/174479-vip-institutional-sales",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.578Z",
+      "title": "把 AI Agent 隐私审计引擎和 Windows UIA 桌面自动化做稳定，我踩过的 4 个真实工程坑",
+      "url": "https://eleduck.com/posts/ARf4wb",
+      "source": "电鸭社区",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T13:03:23.579Z",
+      "title": "【全职坐班】广州 · 北京 · 长沙 · 杭州 · 上海/35K-70K/三一集团人工智能研究院诚招 Agent开发 / AI FDE / Agent评测工程师",
+      "url": "https://eleduck.com/posts/98f3A1",
       "source": "电鸭社区",
       "score": null
     }
