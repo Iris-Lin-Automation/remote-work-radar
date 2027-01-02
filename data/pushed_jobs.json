@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2027-01-01T17:56:36.206Z",
+  "updatedAt": "2027-01-02T04:56:29.240Z",
   "jobs": [
-    {
-      "at": "2026-12-14T06:05:37.065Z",
-      "title": "专业换朋友",
-      "url": "https://eleduck.com/posts/JpfVyk",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-15T04:31:39.509Z",
-      "title": "在手机上跑大模型做个人知识库：元识（comemoria）的设计与实践",
-      "url": "https://eleduck.com/posts/pqfAdo",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-15T04:31:39.510Z",
-      "title": "连夜做了两个年底纯离线小工具（单HTML 3D年会大屏 + 零依赖XLSX拆表EXE），聊聊微工具实战与变现思路",
-      "url": "https://eleduck.com/posts/dDfpr8",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-15T04:31:39.511Z",
-      "title": "请教大家：私有化跑 Dify / n8n 升级和防静默停摆都怎么避坑？顺手写了个 10 项只读预检脚本求拍砖",
-      "url": "https://eleduck.com/posts/0XfxJQ",
-      "source": "电鸭社区",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.079Z",
-      "title": "Quality Analyst -",
-      "url": "https://jobicy.com/jobs/169221-quality-analyst",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
-    {
-      "at": "2026-12-16T01:56:18.080Z",
-      "title": "Medical Information Specialist - Team Lead (Licensed) -",
-      "url": "https://jobicy.com/jobs/169210-medical-information-specialist-team-lead-licensed",
-      "source": "Jobicy·APAC",
-      "score": null
-    },
     {
       "at": "2026-12-16T01:56:18.081Z",
       "title": "Accounting Specialist - Philippines",
@@ -2099,6 +2057,48 @@
       "title": "Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)",
       "url": "https://www.v2ex.com/t/1269343",
       "source": "V2EX·招聘",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T04:56:29.235Z",
+      "title": "Technical Manager (Kuala Lumpur, Malaysia)",
+      "url": "https://jobicy.com/jobs/174474-technical-manager-kuala-lumpur-malaysia-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T04:56:29.236Z",
+      "title": "Recruiter, Sales (APJ)",
+      "url": "https://jobicy.com/jobs/174473-recruiter-sales-apj-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T04:56:29.237Z",
+      "title": "Sr. Security Operations Manager",
+      "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T04:56:29.238Z",
+      "title": "Product Design Lead",
+      "url": "https://jobicy.com/jobs/174448-product-design-lead-2",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T04:56:29.239Z",
+      "title": "AWS Data Engineer (Senior) (Freelancer)",
+      "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
+      "source": "Jobicy·APAC",
+      "score": null
+    },
+    {
+      "at": "2027-01-02T04:56:29.240Z",
+      "title": "写了10年Java后端平时也做数据分析，想用下班时间接点私活，一般怎么起步？",
+      "url": "https://eleduck.com/posts/EQfZpn",
+      "source": "电鸭社区",
       "score": null
     }
   ]

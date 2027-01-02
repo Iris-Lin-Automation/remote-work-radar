@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:21:03.038Z",
+  "updatedAt": "2027-01-02T04:56:29.461Z",
   "keys": [
-    "wwr_backend|https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "wwr_backend|https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "wwr_backend|https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-sscs-supply-chain?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/coder-technologies-inc-enterprise-account-manager-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/ping-identity-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/ping-identity-director-sales-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "wwr_devops|https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-dedicated-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "wwr_devops|https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/agiloft-procurement-manager-procurement-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "wwr_product|https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
@@ -2000,7 +1990,17 @@
     "jobicy|https://jobicy.com/jobs/174160-lead-engineer-hong-kong-2",
     "jobicy|https://jobicy.com/jobs/174159-lead-engineer-ai-payments-app-2",
     "jobicy|https://jobicy.com/jobs/174158-lead-engineer-travel-fx-app-2",
-    "wwr_fullstack|https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    "wwr_fullstack|https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "eleduck|https://eleduck.com/posts/laf7Rp",
+    "eleduck|https://eleduck.com/posts/EQfZpn",
+    "eleduck|https://eleduck.com/posts/L5fAzY",
+    "eleduck|https://eleduck.com/posts/njfk32",
+    "eleduck|https://eleduck.com/posts/XNf147",
+    "jobicy|https://jobicy.com/jobs/174474-technical-manager-kuala-lumpur-malaysia-2",
+    "jobicy|https://jobicy.com/jobs/174473-recruiter-sales-apj-2",
+    "jobicy|https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+    "jobicy|https://jobicy.com/jobs/174448-product-design-lead-2",
+    "jobicy|https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer"
   ],
   "lastDigestDate": "2027-01-02"
 }
